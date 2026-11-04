@@ -108,15 +108,14 @@ if (-not $RiceThemes.Contains($startTheme)) { $startTheme = 'catppuccin' }
 Set-RiceTheme $startTheme -SessionOnly
 
 # ── fzf ─────────────────────────────────────────────────────────────────────
-Import-Module PSFzf
-Set-PsFzfOption -PSReadlineChordProvider 'Ctrl+t' -PSReadlineChordReverseHistory 'Ctrl+r'
+# PSFzf and Terminal-Icons are slow to import, so they load on the first idle moment
+# after the first prompt is drawn (see "Deferred modules" below).
 
 # fuzzy-find a file with a syntax-highlighted preview
 function fzp { fzf --preview 'bat --color=always --style=numbers --line-range=:300 {}' @args }
 
 # ── ls / icons ──────────────────────────────────────────────────────────────
 # Terminal-Icons adds icons to Get-ChildItem (dir, gci); ls & friends use eza
-Import-Module Terminal-Icons
 Remove-Item Alias:ls -Force -ErrorAction SilentlyContinue
 function ls { eza --icons=auto --group-directories-first @args }
 function ll { eza -l --icons=auto --group-directories-first --git --time-style=relative @args }
@@ -151,6 +150,14 @@ Invoke-Expression (&starship init powershell)
 
 # zoxide wraps the prompt, so it must come after starship.  z <dir> / zi (interactive via fzf)
 Invoke-Expression (& { (zoxide init powershell | Out-String) })
+
+# ── Deferred modules ────────────────────────────────────────────────────────
+# Runs once, right after the first prompt is shown, so startup doesn't wait for them
+$null = Register-EngineEvent -SourceIdentifier PowerShell.OnIdle -MaxTriggerCount 1 -Action {
+    Import-Module PSFzf -Global
+    Set-PsFzfOption -PSReadlineChordProvider 'Ctrl+t' -PSReadlineChordReverseHistory 'Ctrl+r'
+    Import-Module Terminal-Icons -Global
+}
 
 # ── Greeting ────────────────────────────────────────────────────────────────
 # Only in an interactive Windows Terminal tab, not in editors, scripts or nested shells
