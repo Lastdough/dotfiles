@@ -1,0 +1,36 @@
+# Repo file → live file, per machine. Read by sync-check.sh and sync-check.ps1.
+#
+# Columns are TAB-separated:  profiles  repo path  live path
+#   profiles   comma list of machines the line applies to: fedora, pve, 204, termux, windows
+#   repo path  relative to the repo root; a trailing / means "every file in this folder"
+#   live path  ~ = home; {DOCUMENTS} and {LOCALAPPDATA} are expanded on Windows
+#
+# Add a line here when you add a file to the repo, then run the check.
+
+# --- shared ---
+fedora,pve,204,windows	shared/starship/starship.toml	~/.config/starship.toml
+
+# --- bash, one .bashrc per machine ---
+fedora	linux/bash/fedora/.bashrc	~/.bashrc
+pve	linux/bash/pve/.bashrc	~/.bashrc
+204	linux/bash/204/.bashrc	~/.bashrc
+termux	linux/bash/termux/.bashrc	~/.bashrc
+
+# --- Hyprland desktop (Fedora) ---
+fedora	linux/hyprland/hypr/hyprland.lua	~/.config/hypr/hyprland.lua
+fedora	linux/hyprland/hypr/hypridle.conf	~/.config/hypr/hypridle.conf
+fedora	linux/hyprland/hypr/hyprlock.conf	~/.config/hypr/hyprlock.conf
+fedora	linux/hyprland/hypr/hyprpaper.conf	~/.config/hypr/hyprpaper.conf
+fedora	linux/hyprland/hypr/KEYBINDS.md	~/.config/hypr/KEYBINDS.md
+fedora	linux/hyprland/hypr/scripts/	~/.config/hypr/scripts/
+fedora	linux/hyprland/waybar/config.jsonc	~/.config/waybar/config.jsonc
+fedora	linux/hyprland/waybar/style.css	~/.config/waybar/style.css
+fedora	linux/hyprland/fuzzel/fuzzel.ini	~/.config/fuzzel/fuzzel.ini
+fedora	linux/hyprland/mako/config	~/.config/mako/config
+fedora	linux/hyprland/fcitx5/profile	~/.config/fcitx5/profile
+
+# --- Windows ---
+windows	windows/powershell/profile.ps1	~/.config/powershell/profile.ps1
+windows	windows/powershell/Microsoft.PowerShell_profile.ps1	{DOCUMENTS}/PowerShell/Microsoft.PowerShell_profile.ps1
+windows	windows/powershell/Microsoft.PowerShell_profile.ps1	{DOCUMENTS}/WindowsPowerShell/Microsoft.PowerShell_profile.ps1
+windows	windows/windows-terminal/settings.json	{LOCALAPPDATA}/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json
