@@ -2,6 +2,8 @@
 
 Work in progress: bash, i3 and friends.
 
+The Hyprland desktop (Fedora) lives in [`hyprland/`](hyprland/); see its README.
+
 Shared configs live in [`../shared/`](../shared/). Starship reads [`../shared/starship/starship.toml`](../shared/starship/starship.toml) from `~/.config/starship.toml`.
 
 ## Prompt
