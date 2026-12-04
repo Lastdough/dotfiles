@@ -51,7 +51,7 @@ Each section is written by `sync-check -u` on that machine. A section only chang
 <!-- sync:fedora:start -->
 ### fedora
 
-Checked 2026-11-23 12:06 on `abdur-fedora`: 17 in sync, 0 out of sync.
+Checked 2026-12-04 21:24 on `abdur-fedora`: 20 in sync, 0 out of sync.
 
 | Status | Repo | Live |
 | --- | --- | --- |
@@ -62,6 +62,7 @@ Checked 2026-11-23 12:06 on `abdur-fedora`: 17 in sync, 0 out of sync.
 | ✅ in sync | `linux/hyprland/hypr/hyprlock.conf` | `~/.config/hypr/hyprlock.conf` |
 | ✅ in sync | `linux/hyprland/hypr/hyprpaper.conf` | `~/.config/hypr/hyprpaper.conf` |
 | ✅ in sync | `linux/hyprland/hypr/KEYBINDS.md` | `~/.config/hypr/KEYBINDS.md` |
+| ✅ in sync | `linux/hyprland/hypr/scripts/clipboard.sh` | `~/.config/hypr/scripts/clipboard.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/lock.sh` | `~/.config/hypr/scripts/lock.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/powermenu.sh` | `~/.config/hypr/scripts/powermenu.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/screenshot.sh` | `~/.config/hypr/scripts/screenshot.sh` |
@@ -72,4 +73,6 @@ Checked 2026-11-23 12:06 on `abdur-fedora`: 17 in sync, 0 out of sync.
 | ✅ in sync | `linux/hyprland/fuzzel/fuzzel.ini` | `~/.config/fuzzel/fuzzel.ini` |
 | ✅ in sync | `linux/hyprland/mako/config` | `~/.config/mako/config` |
 | ✅ in sync | `linux/hyprland/fcitx5/profile` | `~/.config/fcitx5/profile` |
+| ✅ in sync | `linux/hyprland/fcitx5/config` | `~/.config/fcitx5/config` |
+| ✅ in sync | `linux/hyprland/alacritty/alacritty.toml` | `~/.config/alacritty/alacritty.toml` |
 <!-- sync:fedora:end -->

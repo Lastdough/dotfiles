@@ -1,0 +1,8 @@
+# Alacritty config. Copy: select + Ctrl+Shift+C (or select + middle-click to paste
+# the primary selection). Selecting does NOT copy to the clipboard on purpose,
+# so cliphist (Super+V) history stays clean.
+
+[mouse]
+bindings = [
+  { mouse = "Right", action = "Paste" },   # right-click pastes the clipboard (like PowerShell)
+]

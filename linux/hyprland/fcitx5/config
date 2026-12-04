@@ -1,0 +1,11 @@
+# Hotkeys: Ctrl+Space (fcitx5's default trigger) disabled, because it was
+# switching to Japanese by accident. Super+Space (Hyprland bind ->
+# toggle-input.sh) is the only switch key. Zenkaku_Hankaku kept for JP keyboards.
+[Hotkey/TriggerKeys]
+0=Zenkaku_Hankaku
+
+[Hotkey/EnumerateGroupForwardKeys]
+0=
+
+[Hotkey/EnumerateGroupBackwardKeys]
+0=

@@ -4,17 +4,19 @@
     min-height: 0;
 }
 
+/* Radii match hyprland.lua: bar/tooltip = decoration.rounding (5), pills = rounding - 2.
+   Bar margins in config.jsonc = general.gaps_out (10). */
 window#waybar {
     background: rgba(30, 30, 46, 0.75);
     color: #cdd6f4;
-    border-radius: 12px;
+    border-radius: 5px;
     border: 1px solid rgba(137, 180, 250, 0.25);
 }
 
 tooltip {
     background: #1e1e2e;
     border: 1px solid #89b4fa;
-    border-radius: 8px;
+    border-radius: 5px;
 }
 
 #workspaces { margin-left: 6px; }
@@ -23,7 +25,7 @@ tooltip {
     padding: 0 9px;
     margin: 4px 2px;
     color: #a6adc8;
-    border-radius: 8px;
+    border-radius: 3px;
     background: transparent;
 }
 #workspaces button:hover   { background: rgba(137, 180, 250, 0.2); }
@@ -33,7 +35,7 @@ tooltip {
 #submap {
     background: #fab387;
     color: #1e1e2e;
-    border-radius: 8px;
+    border-radius: 3px;
     margin: 4px 0;
     padding: 0 10px;
 }
@@ -44,7 +46,7 @@ tooltip {
 #tray, #memory, #pulseaudio, #backlight, #network, #battery, #custom-power {
     padding: 0 10px;
     margin: 4px 0;
-    border-radius: 8px;
+    border-radius: 3px;
     background: rgba(49, 50, 68, 0.8);
 }
 

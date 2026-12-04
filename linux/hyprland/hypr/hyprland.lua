@@ -114,6 +114,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("/usr/libexec/hyprpolkitagent")
     hl.exec_cmd("nm-applet --indicator")
     hl.exec_cmd("fcitx5 -d --replace")
+    hl.exec_cmd(hyprDir .. "/scripts/clipboard.sh watch")   -- clipboard history (cliphist)
 
     -- My apps (start minimized to the tray, same as in GNOME)
     hl.exec_cmd("insync start")
@@ -141,7 +142,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 10,
+        rounding       = 5,
         rounding_power = 2,
 
         active_opacity   = 1.0,
@@ -287,9 +288,9 @@ hl.bind(key("Return"),         hl.dsp.exec_cmd(terminal))
 hl.bind(key("D"),              hl.dsp.exec_cmd(menu))
 hl.bind(key("SHIFT + Q"),      hl.dsp.window.close())
 
--- Focus: j k l ; (i3 default) and arrows -------------------------------------
+-- Focus: h j k l (vim style) and arrows ---------------------------------------
 local dirs = {
-    { "J", "left"  }, { "K", "down"  }, { "L", "up"    }, { "semicolon", "right" },
+    { "H", "left"  }, { "J", "down" }, { "K", "up"  }, { "L", "right" },
     { "left", "left" }, { "down", "down" }, { "up", "up" }, { "right", "right" },
 }
 for _, d in ipairs(dirs) do
@@ -298,14 +299,20 @@ for _, d in ipairs(dirs) do
 end
 
 -- Split direction for the NEXT window (i3 "split h" / "split v") ------------
-hl.bind(key("H"), hl.dsp.layout("preselect r"))   -- next window opens to the right
-hl.bind(key("V"), hl.dsp.layout("preselect d"))   -- next window opens below
-hl.bind(key("E"), hl.dsp.layout("togglesplit"))   -- flip current split h <-> v
+-- Super+Shift+V toggles where the next window opens: right <-> below.
+-- (Sticks until toggled again, because of permanent_direction_override.)
+local splitBelow = false
+hl.bind(key("SHIFT + V"), function()
+    splitBelow = not splitBelow
+    hl.dispatch(hl.dsp.layout(splitBelow and "preselect d" or "preselect r"))
+    hl.exec_cmd("notify-send -t 1000 Split '" .. (splitBelow and "Next window: below" or "Next window: right") .. "'")
+end)
+hl.bind(key("S"),         hl.dsp.layout("togglesplit"))   -- flip current split h <-> v
 
 -- Layout modes --------------------------------------------------------------
 hl.bind(key("F"),             hl.dsp.window.fullscreen({ mode = "fullscreen" }))
 hl.bind(key("W"),             hl.dsp.group.toggle())     -- tabbed on/off
-hl.bind(key("S"),             hl.dsp.group.toggle())     -- (i3 "stacking" -> same as tabbed)
+hl.bind(key("T"),             hl.dsp.group.toggle())     -- (same as W)
 hl.bind(key("TAB"),           hl.dsp.group.next())       -- next tab
 hl.bind(key("SHIFT + TAB"),   hl.dsp.group.prev())       -- previous tab
 hl.bind(key("SHIFT + space"), hl.dsp.window.float({ action = "toggle" }))
@@ -339,10 +346,10 @@ hl.bind(key("R"), hl.dsp.submap("resize"))
 hl.define_submap("resize", function()
     local step = 10
     local r = { repeating = true }
-    hl.bind("J",         hl.dsp.window.resize({ x = -step, y = 0, relative = true }), r) -- shrink width
-    hl.bind("K",         hl.dsp.window.resize({ x = 0, y =  step, relative = true }), r) -- grow height
-    hl.bind("L",         hl.dsp.window.resize({ x = 0, y = -step, relative = true }), r) -- shrink height
-    hl.bind("semicolon", hl.dsp.window.resize({ x =  step, y = 0, relative = true }), r) -- grow width
+    hl.bind("H",         hl.dsp.window.resize({ x = -step, y = 0, relative = true }), r) -- shrink width
+    hl.bind("J",         hl.dsp.window.resize({ x = 0, y =  step, relative = true }), r) -- grow height
+    hl.bind("K",         hl.dsp.window.resize({ x = 0, y = -step, relative = true }), r) -- shrink height
+    hl.bind("L",         hl.dsp.window.resize({ x =  step, y = 0, relative = true }), r) -- grow width
     hl.bind("left",      hl.dsp.window.resize({ x = -step, y = 0, relative = true }), r)
     hl.bind("down",      hl.dsp.window.resize({ x = 0, y =  step, relative = true }), r)
     hl.bind("up",        hl.dsp.window.resize({ x = 0, y = -step, relative = true }), r)
@@ -355,7 +362,8 @@ end)
 -- Extras (not in i3, but you'll want them) ----------------------------------
 hl.bind(key("F1"),     hl.dsp.exec_cmd(terminal .. " --class cheatsheet -e less " .. hyprDir .. "/KEYBINDS.md"))
 hl.bind(key("escape"), hl.dsp.exec_cmd("loginctl lock-session"))
-hl.bind(key("N"),      hl.dsp.exec_cmd(fileManager))
+hl.bind(key("E"),      hl.dsp.exec_cmd(fileManager))
+hl.bind(key("V"),      hl.dsp.exec_cmd(hyprDir .. "/scripts/clipboard.sh"))   -- clipboard history
 hl.bind(key("space"),  hl.dsp.exec_cmd(hyprDir .. "/scripts/toggle-input.sh"))   -- English <-> Japanese
 
 -- Screenshots: Print = select area, Shift+Print = whole screen (saved + copied)

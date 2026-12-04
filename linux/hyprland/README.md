@@ -1,6 +1,6 @@
 # Hyprland (Fedora 44)
 
-Hyprland desktop on the Fedora laptop. Hyprland 0.57 from the COPR `lionheartp/Hyprland`, with i3-style keybinds (Super is the mod key). The cheat sheet is in [`hypr/KEYBINDS.md`](hypr/KEYBINDS.md), opened with `Super+F1`.
+Hyprland desktop on the Fedora laptop. Hyprland 0.57 from the COPR `lionheartp/Hyprland`, with i3-based keybinds (Super is the mod key; Super+E files, Super+V clipboard history). The cheat sheet is in [`hypr/KEYBINDS.md`](hypr/KEYBINDS.md), opened with `Super+F1`.
 
 Each folder here maps to the same folder under `~/.config/`:
 
@@ -9,8 +9,9 @@ Each folder here maps to the same folder under `~/.config/`:
 | `hypr/` | `hyprland.lua` (main config, Lua `hl.*` API), hyprlock / hypridle / hyprpaper `.conf`, helper scripts |
 | `waybar/` | Bar config and style |
 | `fuzzel/` | App launcher, also used by the power menu |
+| `alacritty/` | Terminal: right-click pastes |
 | `mako/` | Notifications |
-| `fcitx5/` | Input method profile: English ⇄ Japanese (Anthy), toggled with `Super+Space` |
+| `fcitx5/` | Input method profile: English ⇄ Japanese (Anthy), toggled with `Super+Space` (fcitx5's default `Ctrl+Space` trigger disabled in `config`) |
 
 ## Install
 

@@ -28,6 +28,8 @@ fedora	linux/hyprland/waybar/style.css	~/.config/waybar/style.css
 fedora	linux/hyprland/fuzzel/fuzzel.ini	~/.config/fuzzel/fuzzel.ini
 fedora	linux/hyprland/mako/config	~/.config/mako/config
 fedora	linux/hyprland/fcitx5/profile	~/.config/fcitx5/profile
+fedora	linux/hyprland/fcitx5/config	~/.config/fcitx5/config
+fedora	linux/hyprland/alacritty/alacritty.toml	~/.config/alacritty/alacritty.toml
 
 # --- Windows ---
 windows	windows/powershell/profile.ps1	~/.config/powershell/profile.ps1
