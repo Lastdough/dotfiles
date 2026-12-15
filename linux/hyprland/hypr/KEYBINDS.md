@@ -8,7 +8,8 @@ THE BASICS
   Mod + Shift + q          close window
   Mod + Shift + e          power menu: lock / log out / suspend / reboot / off
   Mod + Shift + c / r      reload config (after editing hyprland.lua)
-  Mod + F1                 this cheat sheet
+  Mod + F1                 this cheat sheet (press again to close)
+  Mod + F2                 IntelliJ / Android Studio shortcuts (toggle)
 
 FOCUS & MOVE
   Mod + h j k l            focus  left / down / up / right

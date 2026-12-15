@@ -9,6 +9,7 @@
 
 # --- shared ---
 fedora,pve,204,windows	shared/starship/starship.toml	~/.config/starship.toml
+fedora	shared/ideavim/.ideavimrc	~/.ideavimrc
 
 # --- bash, one .bashrc per machine ---
 fedora	linux/bash/fedora/.bashrc	~/.bashrc
@@ -22,6 +23,7 @@ fedora	linux/hyprland/hypr/hypridle.conf	~/.config/hypr/hypridle.conf
 fedora	linux/hyprland/hypr/hyprlock.conf	~/.config/hypr/hyprlock.conf
 fedora	linux/hyprland/hypr/hyprpaper.conf	~/.config/hypr/hyprpaper.conf
 fedora	linux/hyprland/hypr/KEYBINDS.md	~/.config/hypr/KEYBINDS.md
+fedora	linux/hyprland/hypr/JETBRAINS.md	~/.config/hypr/JETBRAINS.md
 fedora	linux/hyprland/hypr/scripts/	~/.config/hypr/scripts/
 fedora	linux/hyprland/waybar/config.jsonc	~/.config/waybar/config.jsonc
 fedora	linux/hyprland/waybar/style.css	~/.config/waybar/style.css

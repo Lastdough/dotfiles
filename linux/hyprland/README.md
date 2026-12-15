@@ -1,6 +1,6 @@
 # Hyprland (Fedora 44)
 
-Hyprland desktop on the Fedora laptop. Hyprland 0.57 from the COPR `lionheartp/Hyprland`, with i3-based keybinds (Super is the mod key; Super+E files, Super+V clipboard history). The cheat sheet is in [`hypr/KEYBINDS.md`](hypr/KEYBINDS.md), opened with `Super+F1`.
+Hyprland desktop on the Fedora laptop. Hyprland 0.57 from the COPR `lionheartp/Hyprland`, with i3-based keybinds (Super is the mod key; Super+E files, Super+V clipboard history). The cheat sheet is in [`hypr/KEYBINDS.md`](hypr/KEYBINDS.md), toggled with `Super+F1` (press again to close). [`hypr/JETBRAINS.md`](hypr/JETBRAINS.md) lists IntelliJ / Android Studio shortcuts and the IdeaVim layer ([`shared/ideavim/.ideavimrc`](../../shared/ideavim/.ideavimrc)), toggled with `Super+F2`.
 
 Each folder here maps to the same folder under `~/.config/`:
 

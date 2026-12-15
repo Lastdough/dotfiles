@@ -1,6 +1,7 @@
 -- ============================================================================
 --  Hyprland 0.57 config: i3-style keybinds (default i3 layout, Mod = Super)
 --  Cheat sheet:   Super + F1        (or read ~/.config/hypr/KEYBINDS.md)
+--  IDE keys:      Super + F2        (IntelliJ / Android Studio, JETBRAINS.md)
 --  Check config:  Hyprland --verify-config -c ~/.config/hypr/hyprland.lua
 --  Wiki:          https://wiki.hypr.land/configuring/
 -- ============================================================================
@@ -360,7 +361,15 @@ hl.define_submap("resize", function()
 end)
 
 -- Extras (not in i3, but you'll want them) ----------------------------------
-hl.bind(key("F1"),     hl.dsp.exec_cmd(terminal .. " --class cheatsheet -e less " .. hyprDir .. "/KEYBINDS.md"))
+-- Cheat sheets toggle: press once to open, again to close.
+-- If `less` is already showing the file, kill it (its window closes); otherwise open it.
+-- The ^ anchor matters: without it pkill would also match (and kill) the sh -c running this line.
+local function cheatsheet(file)
+    local path = hyprDir .. "/" .. file
+    return hl.dsp.exec_cmd("pkill -f '^less " .. path .. "' || " .. terminal .. " --class cheatsheet -e less " .. path)
+end
+hl.bind(key("F1"), cheatsheet("KEYBINDS.md"))
+hl.bind(key("F2"), cheatsheet("JETBRAINS.md"))   -- IntelliJ / Android Studio keys
 hl.bind(key("escape"), hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind(key("E"),      hl.dsp.exec_cmd(fileManager))
 hl.bind(key("V"),      hl.dsp.exec_cmd(hyprDir .. "/scripts/clipboard.sh"))   -- clipboard history

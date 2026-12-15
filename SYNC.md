@@ -51,17 +51,19 @@ Each section is written by `sync-check -u` on that machine. A section only chang
 <!-- sync:fedora:start -->
 ### fedora
 
-Checked 2026-12-04 21:24 on `abdur-fedora`: 20 in sync, 0 out of sync.
+Checked 2026-12-15 18:53 on `abdur-fedora`: 22 in sync, 0 out of sync.
 
 | Status | Repo | Live |
 | --- | --- | --- |
 | ✅ in sync | `shared/starship/starship.toml` | `~/.config/starship.toml` |
+| ✅ in sync | `shared/ideavim/.ideavimrc` | `~/.ideavimrc` |
 | ✅ in sync | `linux/bash/fedora/.bashrc` | `~/.bashrc` |
 | ✅ in sync | `linux/hyprland/hypr/hyprland.lua` | `~/.config/hypr/hyprland.lua` |
 | ✅ in sync | `linux/hyprland/hypr/hypridle.conf` | `~/.config/hypr/hypridle.conf` |
 | ✅ in sync | `linux/hyprland/hypr/hyprlock.conf` | `~/.config/hypr/hyprlock.conf` |
 | ✅ in sync | `linux/hyprland/hypr/hyprpaper.conf` | `~/.config/hypr/hyprpaper.conf` |
 | ✅ in sync | `linux/hyprland/hypr/KEYBINDS.md` | `~/.config/hypr/KEYBINDS.md` |
+| ✅ in sync | `linux/hyprland/hypr/JETBRAINS.md` | `~/.config/hypr/JETBRAINS.md` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/clipboard.sh` | `~/.config/hypr/scripts/clipboard.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/lock.sh` | `~/.config/hypr/scripts/lock.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/powermenu.sh` | `~/.config/hypr/scripts/powermenu.sh` |
