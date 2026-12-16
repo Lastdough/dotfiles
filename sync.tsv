@@ -10,6 +10,11 @@
 # --- shared ---
 fedora,pve,204,windows	shared/starship/starship.toml	~/.config/starship.toml
 fedora	shared/ideavim/.ideavimrc	~/.ideavimrc
+# IDE keymap, one file per IDE (Android Studio adds its own Apply Changes keys). The live paths contain the IDE version: update after a major upgrade.
+fedora	shared/jetbrains/Alt-keys.android-studio.xml	~/.config/Google/AndroidStudio2026.2.3/keymaps/Alt-keys.xml
+fedora	shared/jetbrains/keymap.xml	~/.config/Google/AndroidStudio2026.2.3/options/linux/keymap.xml
+fedora	shared/jetbrains/Alt-keys.intellij.xml	~/.config/JetBrains/IntelliJIdea2026.2/keymaps/Alt-keys.xml
+fedora	shared/jetbrains/keymap.xml	~/.config/JetBrains/IntelliJIdea2026.2/options/linux/keymap.xml
 
 # --- bash, one .bashrc per machine ---
 fedora	linux/bash/fedora/.bashrc	~/.bashrc

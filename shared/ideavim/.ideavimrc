@@ -3,12 +3,11 @@
 "   * Insert mode: every Ctrl/Alt/Shift shortcut goes to the IDE.
 "   * Normal mode: Vim keeps a few Ctrl keys (scroll, jumps, redo, block select),
 "     everything else goes to the IDE.
-"   * jj leaves insert mode. Space is the leader for IDE actions.
-" Cheat sheet: Super + F2 (bottom section). Reload after editing: Space V
+"   * jj leaves insert mode. IDE actions are on Alt + letter.
+" Cheat sheet: Super + F2 (bottom section). Reload after editing: Alt+Shift+V
 " Old version: ~/.ideavimrc.bak-2026-12-05.  Find action ids: :actionlist <word>
 
 "" ---------------------------------------------------------------- options --
-let mapleader = " "
 set scrolloff=5
 set incsearch
 set ignorecase
@@ -19,7 +18,7 @@ set showmode                " show -- INSERT -- etc.
 set clipboard=unnamedplus,ideaput
 set ideajoin                " J joins lines smartly (like Ctrl+Shift+J)
 set idearefactormode=keep   " stay in the current mode during rename etc.
-set timeoutlen=1000         " ms to wait for the next key of jj / Space x
+set timeoutlen=1000         " ms to wait for the next key of jj, gd, ...
 
 "" ---------------------------------------------------------------- plugins --
 Plug 'machakann/vim-highlightedyank'  " flash what you yanked
@@ -75,7 +74,7 @@ sethandler <C-f> a:ide
 sethandler <C-g> a:ide
 sethandler <C-h> n:vim i-v:ide   " normal: go to split left  | else IDE
 sethandler <C-j> n:vim i-v:ide   " normal: go to split below
-sethandler <C-k> n:vim i-v:ide   " normal: go to split above (commit: Space k)
+sethandler <C-k> n:vim i-v:ide   " normal: go to split above (commit: Alt+K)
 sethandler <C-l> n:vim i-v:ide   " normal: go to split right
 sethandler <C-n> a:ide
 sethandler <C-p> a:ide
@@ -111,54 +110,16 @@ nmap ]c <Action>(VcsShowNextChangeMarker)
 nmap [c <Action>(VcsShowPrevChangeMarker)
 nmap K  <Action>(QuickJavaDoc)
 
-"" ------------------------------------------------- Space: IDE actions --
-" find
-nmap <leader><leader> <Action>(SearchEverywhere)
-nmap <leader>f <Action>(GotoFile)
-nmap <leader>c <Action>(GotoClass)
-nmap <leader>S <Action>(GotoSymbol)
-nmap <leader>e <Action>(RecentFiles)
-nmap <leader>l <Action>(RecentLocations)
-nmap <leader>g <Action>(FindInPath)
-nmap <leader>o <Action>(FileStructurePopup)
-nmap <leader>p <Action>(GotoAction)
-" code
-nmap <leader>a <Action>(ShowIntentionActions)
-vmap <leader>a <Action>(ShowIntentionActions)
-nmap <leader>r <Action>(RenameElement)
-nmap <leader>R <Action>(Refactorings.QuickListPopupAction)
-vmap <leader>R <Action>(Refactorings.QuickListPopupAction)
-nmap <leader>m <Action>(ReformatCode)
-vmap <leader>m <Action>(ReformatCode)
-nmap <leader>i <Action>(OptimizeImports)
-nmap <leader>n <Action>(Generate)
-" run / debug
-nmap <leader>x <Action>(Run)
-nmap <leader>d <Action>(Debug)
-nmap <leader>X <Action>(RunClass)
-nmap <leader>q <Action>(Stop)
-nmap <leader>b <Action>(ToggleLineBreakpoint)
+"" ------------------------------------------------- tabs, splits, reload --
+" IDE actions are on Alt + letter (IDE keymap "Alt-keys", see the cheat sheet).
 " tabs & splits (switch tabs with Alt+Left/Right or Ctrl+Tab)
 " Alt+Shift+Q closes the tab in any mode (like Super+Shift+Q in Hyprland)
 nmap <A-S-q> <Action>(CloseContent)
 imap <A-S-q> <Action>(CloseContent)
 vmap <A-S-q> <Action>(CloseContent)
-nmap <leader>v  <Action>(SplitVertically)
-nmap <leader>h  <Action>(SplitHorizontally)
 nnoremap <C-h> <C-w>h
 nnoremap <C-j> <C-w>j
 nnoremap <C-k> <C-w>k
 nnoremap <C-l> <C-w>l
-nmap <leader>wC <Action>(CloseAllEditorsButActive)
-nmap <leader>wA <Action>(CloseAllEditors)
-nmap <leader>wu <Action>(ReopenClosedTab)
-nmap <leader>wm <Action>(MoveEditorToOppositeTabGroup)
-nmap <leader>wo <Action>(UnsplitAll)
-" windows / git
-nmap <leader>1 <Action>(ActivateProjectToolWindow)
-nmap <leader>t <Action>(ActivateTerminalToolWindow)
-nmap <leader>z <Action>(HideAllWindows)
-nmap <leader>k <Action>(CheckinProject)
-nmap <leader>G <Action>(Vcs.QuickListPopupAction)
 " this file
-nnoremap <leader>V :source ~/.ideavimrc<CR>
+nnoremap <A-S-v> :source ~/.ideavimrc<CR>

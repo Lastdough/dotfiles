@@ -51,12 +51,16 @@ Each section is written by `sync-check -u` on that machine. A section only chang
 <!-- sync:fedora:start -->
 ### fedora
 
-Checked 2026-12-15 18:53 on `abdur-fedora`: 22 in sync, 0 out of sync.
+Checked 2026-12-16 21:06 on `abdur-fedora`: 26 in sync, 0 out of sync.
 
 | Status | Repo | Live |
 | --- | --- | --- |
 | ✅ in sync | `shared/starship/starship.toml` | `~/.config/starship.toml` |
 | ✅ in sync | `shared/ideavim/.ideavimrc` | `~/.ideavimrc` |
+| ✅ in sync | `shared/jetbrains/Alt-keys.android-studio.xml` | `~/.config/Google/AndroidStudio2026.2.3/keymaps/Alt-keys.xml` |
+| ✅ in sync | `shared/jetbrains/keymap.xml` | `~/.config/Google/AndroidStudio2026.2.3/options/linux/keymap.xml` |
+| ✅ in sync | `shared/jetbrains/Alt-keys.intellij.xml` | `~/.config/JetBrains/IntelliJIdea2026.2/keymaps/Alt-keys.xml` |
+| ✅ in sync | `shared/jetbrains/keymap.xml` | `~/.config/JetBrains/IntelliJIdea2026.2/options/linux/keymap.xml` |
 | ✅ in sync | `linux/bash/fedora/.bashrc` | `~/.bashrc` |
 | ✅ in sync | `linux/hyprland/hypr/hyprland.lua` | `~/.config/hypr/hyprland.lua` |
 | ✅ in sync | `linux/hyprland/hypr/hypridle.conf` | `~/.config/hypr/hypridle.conf` |

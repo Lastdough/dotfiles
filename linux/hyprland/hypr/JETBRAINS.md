@@ -1,6 +1,21 @@
-INTELLIJ / ANDROID STUDIO SHORTCUTS      default Linux keymap
+INTELLIJ / ANDROID STUDIO SHORTCUTS      keymap: Alt-keys (default Linux + Alt)
 ====================================================================
                                           press q to close, / to search
+
+ALT KEYS (custom, work in any mode)
+  Alt + f / c / s          file / class / symbol
+  Alt + e / l              recent files / recent locations
+  Alt + p                  find action         Alt + a  quick fix
+  Alt + r                  rename              Alt + i  generate / new file
+  Alt + x / d / q          run / debug / stop
+  Alt + b                  toggle breakpoint
+  Alt + Shift + x          run this file (same as Ctrl + Shift + F10)
+  Alt + v / h              split right / split below
+  Alt + n                  move tab to other split
+  Alt + Shift + n          close other splits
+  Alt + Shift + w          close other tabs    Alt + u  reopen closed tab
+  Alt + t / z / k          terminal / hide tool windows / commit
+  Alt + o                  file structure
 
 FIND ANYTHING
   Shift Shift              search everywhere
@@ -40,7 +55,7 @@ EDIT
   Alt + Shift + ↑ / ↓      move line up / down
   Ctrl + Shift + Enter     complete statement (adds ; { } etc.)
   Ctrl + Shift + j         join lines          Ctrl + Shift + v  paste from history
-  Alt + Insert             generate (constructor, getters, toString...)
+  Alt + i                  generate / new file   (replaces Alt + Insert)
   Ctrl + o / Ctrl + i      override / implement methods
   Ctrl + Alt + t           surround with (if, try, ...)
   Ctrl + Alt + l           reformat            Ctrl + Alt + o  optimize imports
@@ -93,23 +108,9 @@ IDEAVIM LAYER (~/.ideavimrc)   typing = IntelliJ, moving = Vim
   v…  then Backspace       delete the selection and start typing (clipboard untouched)
   daa  cia                 delete / change a function argument
 
-  Space Space              search everywhere   Space p  find action
-  Space f / c / S          file / class / symbol
-  Space e / l              recent files / recent locations
-  Space g                  find in project     Space o  file structure
-  Space a                  quick fix (Alt+Enter)
-  Space r / R              rename / refactor menu
-  Space m / i / n          reformat / optimize imports / generate
-  Space x / d / X / q      run / debug / run this file / stop
-  Space b                  toggle breakpoint
   Alt + Shift + q          close tab, any mode  (switch: Alt+Left/Right, Ctrl+Tab)
-  Space w C / A / u        close other tabs / close all / reopen closed
-  Space v / h              split right / split below
   Ctrl + h j k l           go to split left / down / up / right (normal mode)
-  Space w m / o            move tab to other split / close other splits
-  Space 1 / t / z          project tree / terminal / hide tool windows
-  Space k / G              commit / git menu
-  Space V                  reload ~/.ideavimrc
+  Alt + Shift + v          reload ~/.ideavimrc (normal mode)
 
 WARNING ON HYPRLAND
   Ctrl + Alt + F1…F12 switch to a text console (TTY), so these IDE keys
