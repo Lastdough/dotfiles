@@ -289,6 +289,20 @@ hl.bind(key("Return"),         hl.dsp.exec_cmd(terminal))
 hl.bind(key("D"),              hl.dsp.exec_cmd(menu))
 hl.bind(key("SHIFT + Q"),      hl.dsp.window.close())
 
+-- Super+Shift+T: launch the last closed app again (fresh start, not the old session).
+-- Closed windows are logged to a file so the list survives config reloads.
+hl.on("window.close", function(w)
+    if not w or not w.class or w.class == "" or w.class == "cheatsheet" then return end
+    if w.floating then   -- a dialog/popup of an app that's still open doesn't count
+        for _, o in ipairs(hl.get_windows() or {}) do
+            if o.pid == w.pid and o.address ~= w.address then return end
+        end
+    end
+    local f = io.open((os.getenv("XDG_RUNTIME_DIR") or "/tmp") .. "/hypr-closed.log", "a")
+    if f then f:write(w.class, "\n"); f:close() end
+end)
+hl.bind(key("SHIFT + T"),      hl.dsp.exec_cmd(hyprDir .. "/scripts/reopen.py"))
+
 -- Focus: h j k l (vim style) and arrows ---------------------------------------
 local dirs = {
     { "H", "left"  }, { "J", "down" }, { "K", "up"  }, { "L", "right" },

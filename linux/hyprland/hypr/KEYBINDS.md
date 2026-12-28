@@ -6,6 +6,7 @@ THE BASICS
   Mod + Enter              terminal (alacritty)
   Mod + d                  app launcher (fuzzel, type to search)
   Mod + Shift + q          close window
+  Mod + Shift + t          reopen the last closed app (again = the one before it)
   Mod + Shift + e          power menu: lock / log out / suspend / reboot / off
   Mod + Shift + c / r      reload config (after editing hyprland.lua)
   Mod + F1                 this cheat sheet (press again to close)

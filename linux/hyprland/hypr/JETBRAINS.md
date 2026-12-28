@@ -46,7 +46,7 @@ EDIT
   Ctrl + Space             completion          Ctrl + Shift + Space  smart
   Alt + Enter              quick fix / intention (the light bulb)
   Ctrl + p                 parameter info      Ctrl + q  quick docs
-  Ctrl + d                 duplicate line      Ctrl + y  delete line
+  Ctrl + d                 duplicate line/sel  Ctrl + y  delete line
   Ctrl + /                 comment line        Ctrl + Shift + /  block comment
   Ctrl + w / Ctrl+Shift+w  grow / shrink selection
   Alt + j                  add next occurrence (multi-cursor)

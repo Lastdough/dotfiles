@@ -51,7 +51,7 @@ Each section is written by `sync-check -u` on that machine. A section only chang
 <!-- sync:fedora:start -->
 ### fedora
 
-Checked 2026-12-16 21:06 on `abdur-fedora`: 26 in sync, 0 out of sync.
+Checked 2026-12-16 22:38 on `abdur-fedora`: 27 in sync, 0 out of sync.
 
 | Status | Repo | Live |
 | --- | --- | --- |
@@ -71,6 +71,7 @@ Checked 2026-12-16 21:06 on `abdur-fedora`: 26 in sync, 0 out of sync.
 | ✅ in sync | `linux/hyprland/hypr/scripts/clipboard.sh` | `~/.config/hypr/scripts/clipboard.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/lock.sh` | `~/.config/hypr/scripts/lock.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/powermenu.sh` | `~/.config/hypr/scripts/powermenu.sh` |
+| ✅ in sync | `linux/hyprland/hypr/scripts/reopen.py` | `~/.config/hypr/scripts/reopen.py` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/screenshot.sh` | `~/.config/hypr/scripts/screenshot.sh` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/test-lock-password.py` | `~/.config/hypr/scripts/test-lock-password.py` |
 | ✅ in sync | `linux/hyprland/hypr/scripts/toggle-input.sh` | `~/.config/hypr/scripts/toggle-input.sh` |

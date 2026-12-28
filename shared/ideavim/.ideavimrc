@@ -58,7 +58,7 @@ inoremap jj <Esc>
 " Overrides the pop-up choices in Settings > Editor > Vim, in every IDE.
 " a = all modes, n = normal, v = visual, i = insert.
 " Vim in normal/visual, IDE while typing:
-sethandler <C-d> n-v:vim i:ide   " half-page down    | insert: duplicate line
+sethandler <C-d> n:vim i-v:ide   " normal: half-page down | insert: duplicate line, visual: duplicate selection
 sethandler <C-u> n-v:vim i:ide   " half-page up      | insert: (IDE)
 sethandler <C-o> n-v:vim i:ide   " jump back         | insert: override methods
 sethandler <C-i> n-v:vim i:ide   " jump forward      | insert: implement methods
