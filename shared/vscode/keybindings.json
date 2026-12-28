@@ -1,0 +1,1509 @@
+[
+    // IntelliJ default Linux keys, own copy (replaces the extension k--kato.intellij-idea-keybindings). Entries further down win over these.
+    {"key": "enter", "command": "acceptSelectedSuggestion", "when": "!inlineEditIsVisible && !inInlineEditsPreviewEditor && acceptSuggestionOnEnter && suggestWidgetVisible && suggestionMakesTextEdit && textInputFocus"},
+    {"key": "tab", "command": "acceptAlternativeSelectedSuggestion", "when": "!inlineEditIsVisible && !inInlineEditsPreviewEditor && acceptSuggestionOnEnter && suggestWidgetVisible && textInputFocus"},
+    {"key": "ctrl+shift+enter", "command": "runCommands", "when": "suggestWidgetVisible && textInputFocus && (editorLangId == 'javascript' || editorLangId == 'typescript') && config.javascript.format.semicolons == 'insert'", "args": {"commands": ["acceptSelectedSuggestion", {"command": "cursorMove", "args": {"to": "wrappedLineEnd"}}, {"command": "editor.action.insertSnippet", "args": {"snippet": ";"}}]}},
+    {"key": "ctrl+shift+enter", "command": "acceptSelectedSuggestion", "when": "suggestWidgetVisible && textInputFocus"},
+    {"key": "ctrl+p", "command": "editor.action.triggerParameterHints", "when": "editorHasSignatureHelpProvider && editorTextFocus"},
+    {"key": "ctrl+q", "command": "editor.action.showHover", "when": "editorTextFocus"},
+    {"key": "ctrl+f1", "command": "editor.action.showHover", "when": "editorTextFocus"},
+    {"key": "alt+insert", "command": "editor.action.sourceAction", "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"},
+    {"key": "alt+insert", "command": "workbench.action.files.newUntitledFile", "when": "(!editorHasCodeActionsProvider && editorTextFocus) || !editorTextFocus"},
+    {"key": "ctrl+o", "command": "editor.action.codeAction", "when": "editorLangId == java && javaLSReady && editorTextFocus", "args": {"kind": "source.overrideMethods"}},
+    {"key": "ctrl+i", "command": "editor.action.codeAction", "when": "editorLangId == java && javaLSReady && editorTextFocus", "args": {"kind": "source.overrideMethods"}},
+    {"key": "ctrl+/", "command": "editor.action.commentLine", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+numpad_divide", "command": "editor.action.commentLine", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+shift+/", "command": "editor.action.blockComment", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+shift+numpad_divide", "command": "editor.action.blockComment", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+w", "command": "editor.action.smartSelect.grow", "when": "editorTextFocus"},
+    {"key": "ctrl+shift+w", "command": "editor.action.smartSelect.shrink", "when": "editorTextFocus"},
+    {"key": "alt+enter", "command": "editor.action.quickFix", "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"},
+    {"key": "alt+enter", "command": "notebook.cell.executeAndInsertBelow", "when": "notebookCellListFocused && notebookCellType == 'markup' || notebookCellListFocused && notebookMissingKernelExtension && !notebookCellExecuting && notebookCellType == 'code' || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelCount > 0 || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelSourceCount > 0"},
+    {"key": "ctrl+alt+l", "command": "notebook.formatCell", "when": "editorHasDocumentFormattingProvider && editorTextFocus && inCompositeEditor && notebookEditable && !editorReadonly && activeEditor == 'workbench.editor.notebook'"},
+    {"key": "ctrl+alt+l", "command": "editor.action.formatDocument", "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly && !inCompositeEditor"},
+    {"key": "ctrl+alt+l", "command": "editor.action.formatDocument.none", "when": "editorTextFocus && !editorHasDocumentFormattingProvider && !editorReadonly"},
+    {"key": "ctrl+alt+l", "command": "editor.action.formatSelection", "when": "editorHasDocumentSelectionFormattingProvider && editorHasSelection && editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+alt+l", "command": "notebook.format", "when": "notebookEditable && !editorTextFocus && activeEditor == 'workbench.editor.notebook'"},
+    {"key": "ctrl+alt+o", "command": "editor.action.organizeImports", "when": "editorTextFocus && !editorReadonly && supportedCodeAction =~ /(\\s|^)source\\.organizeImports\\b/"},
+    {"key": "ctrl+x", "command": "editor.action.clipboardCutAction", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "shift+delete", "command": "editor.action.clipboardCutAction", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+d", "command": "editor.action.copyLinesDownAction", "when": "editorTextFocus && !editorReadonly && !editorHasSelection"},
+    {"key": "ctrl+d", "command": "editor.action.duplicateSelection", "when": "editorTextFocus && !editorReadonly && editorHasSelection"},
+    {"key": "ctrl+y", "command": "editor.action.deleteLines", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+shift+j", "command": "editor.action.joinLines", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+enter", "command": "notebook.cell.insertCodeCellBelow", "when": "notebookCellListFocused && !inputFocus"},
+    {"key": "shift+enter", "command": "editor.action.insertLineAfter", "when": "editorTextFocus && !editorReadonly && !notebookEditorFocused"},
+    {"key": "shift+enter", "command": "notebook.cell.executeAndSelectBelow", "when": "notebookCellListFocused && notebookCellType == 'markup' || notebookCellListFocused && notebookMissingKernelExtension && !notebookCellExecuting && notebookCellType == 'code' || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelCount > 0 || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelSourceCount > 0"},
+    {"key": "ctrl+right", "command": "cursorWordRight", "when": "editorTextFocus && !inlineSuggestionVisible"},
+    {"key": "ctrl+left", "command": "cursorWordLeft", "when": "editorTextFocus"},
+    {"key": "ctrl+shift+right", "command": "cursorWordRightSelect", "when": "editorTextFocus"},
+    {"key": "ctrl+shift+left", "command": "cursorWordLeftSelect", "when": "editorTextFocus"},
+    {"key": "ctrl+delete", "command": "deleteWordRight", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+backspace", "command": "deleteWordLeft", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+.", "command": "editor.toggleFold", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+=", "command": "editor.unfold", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+numpad_add", "command": "editor.unfold", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+-", "command": "editor.fold", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+numpad_subtract", "command": "editor.fold", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+alt+=", "command": "editor.unfoldRecursively", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+alt+numpad_add", "command": "editor.unfoldRecursively", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+alt+-", "command": "editor.foldRecursively", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+alt+numpad_subtract", "command": "editor.foldRecursively", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+shift+=", "command": "editor.unfoldAll", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+shift+numpad_add", "command": "editor.unfoldAll", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+shift+-", "command": "editor.foldAll", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+shift+numpad_subtract", "command": "editor.foldAll", "when": "editorFocus && foldingEnabled"},
+    {"key": "ctrl+f4", "command": "workbench.action.closeActiveEditor"},
+    {"key": "alt+j", "command": "editor.action.addSelectionToNextFindMatch", "when": "editorFocus"},
+    {"key": "alt+shift+j", "command": "cursorUndo", "when": "editorTextFocus"},
+    {"key": "shift+alt+down", "command": "notebook.cell.copyDown", "when": "notebookEditorFocused && !inputFocus"},
+    {"key": "shift+alt+insert", "command": "editor.action.toggleColumnSelection"},
+    {"key": "shift+alt+.", "command": "editor.action.fontZoomIn", "when": "editorTextFocus"},
+    {"key": "shift+alt+,", "command": "editor.action.fontZoomOut", "when": "editorTextFocus"},
+    {"key": "f3", "command": "editor.action.nextMatchFindAction", "when": "editorFocus"},
+    {"key": "shift+f3", "command": "editor.action.previousMatchFindAction", "when": "editorFocus"},
+    {"key": "ctrl+r", "command": "editor.action.startFindReplaceAction", "when": "editorFocus || editorIsOpen"},
+    {"key": "ctrl+shift+f", "command": "workbench.action.findInFiles", "when": "!explorerResourceIsFolder || !filesExplorerFocus"},
+    {"key": "ctrl+shift+f", "command": "filesExplorer.findInFolder", "when": "explorerResourceIsFolder && filesExplorerFocus"},
+    {"key": "ctrl+shift+r", "command": "workbench.action.replaceInFiles"},
+    {"key": "alt+f7", "command": "references-view.findReferences", "when": "editorHasReferenceProvider"},
+    {"key": "alt+ctrl+f7", "command": "editor.action.referenceSearch.trigger", "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor"},
+    {"key": "ctrl+f9", "command": "workbench.action.tasks.build"},
+    {"key": "ctrl ctrl", "command": "workbench.action.tasks.runTask", "when": "taskCommandsRegistered && !terminalFocus"},
+    {"key": "ctrl+f2", "command": "workbench.action.debug.stop", "when": "inDebugMode && !focusedSessionIsAttach"},
+    {"key": "f8", "command": "workbench.action.debug.stepOver", "when": "debugState == 'stopped'"},
+    {"key": "f7", "command": "workbench.action.debug.stepInto", "when": "debugState != 'inactive'"},
+    {"key": "shift+f8", "command": "workbench.action.debug.stepOut", "when": "debugState == 'stopped'"},
+    {"key": "alt+f9", "command": "editor.debug.action.runToCursor", "when": "debugState == 'stopped'"},
+    {"key": "alt+f8", "command": "workbench.debug.action.toggleRepl", "when": "debuggersAvailable"},
+    {"key": "alt+f8", "command": "editor.debug.action.selectionToRepl", "when": "debuggersAvailable && editorTextFocus && editorHasSelection"},
+    {"key": "f9", "command": "workbench.action.debug.continue", "when": "inDebugMode"},
+    {"key": "ctrl+f8", "command": "editor.debug.action.toggleBreakpoint", "when": "debuggersAvailable && editorTextFocus"},
+    {"key": "ctrl+shift+f8", "command": "workbench.debug.action.focusBreakpointsView"},
+    {"key": "ctrl+n", "command": "workbench.action.showAllSymbols"},
+    {"key": "ctrl+shift+n", "command": "workbench.action.quickOpen"},
+    {"key": "ctrl+alt+shift+n", "command": "workbench.action.gotoSymbol", "when": "editorTextFocus"},
+    {"key": "alt+left", "command": "workbench.action.previousEditor", "when": "!terminalFocus"},
+    {"key": "alt+right", "command": "workbench.action.nextEditor", "when": "!terminalFocus"},
+    {"key": "shift+escape", "command": "workbench.action.toggleSidebarVisibility", "when": "sideBarFocus"},
+    {"key": "shift+escape", "command": "workbench.action.toggleAuxiliaryBar", "when": "auxiliaryBarFocus"},
+    {"key": "shift+escape", "command": "workbench.action.togglePanel", "when": "panelFocus"},
+    {"key": "ctrl+shift+'", "command": "workbench.action.toggleMaximizedPanel", "when": "problemFocus || focusedView == 'workbench.panel.output' || inDebugRepl || terminalFocus"},
+    {"key": "ctrl+g", "command": "workbench.action.gotoLine"},
+    {"key": "ctrl+shift+e", "command": "workbench.action.quickOpenNavigatePreviousInRecentFilesPicker", "when": "inQuickOpen"},
+    {"key": "ctrl+alt+left", "command": "-workbench.action.moveEditorToPreviousGroup"},
+    {"key": "ctrl+alt+left", "command": "workbench.action.navigateBack", "when": "canNavigateBack"},
+    {"key": "ctrl+alt+right", "command": "-workbench.action.moveEditorToNextGroup"},
+    {"key": "ctrl+alt+right", "command": "workbench.action.navigateForward", "when": "canNavigateForward"},
+    {"key": "ctrl+shift+backspace", "command": "workbench.action.navigateToLastEditLocation"},
+    {"key": "ctrl+b", "command": "editor.action.goToDeclaration", "when": "editorTextFocus"},
+    {"key": "ctrl+alt+b", "command": "editor.action.goToImplementation", "when": "editorHasImplementationProvider && editorTextFocus && !isInEmbeddedEditor"},
+    {"key": "ctrl+u", "command": "java.action.navigateToSuperImplementation", "when": "editorLangId == java && javaLSReady && editorHasImplementationProvider && editorTextFocus && !isInEmbeddedEditor"},
+    {"key": "ctrl+shift+i", "command": "editor.action.previewDeclaration"},
+    {"key": "ctrl+shift+b", "command": "editor.action.goToTypeDefinition", "when": "editorTextFocus"},
+    {"key": "ctrl+u", "command": "java.action.navigateToSuperImplementation", "when": "editorTextFocus && java:serverMode == Standard"},
+    {"key": "ctrl+u", "command": "dart.goToSuper", "when": "editorTextFocus && editorLangId == 'dart'"},
+    {"key": "alt+7", "command": "outline.focus"},
+    {"key": "ctrl+f12", "command": "workbench.action.gotoSymbol", "when": "editorTextFocus"},
+    {"key": "ctrl+h", "command": "java.action.showTypeHierarchy", "when": "editorLangId == java && javaLSReady && editorTextFocus"},
+    {"key": "ctrl+alt+h", "command": "references-view.showCallHierarchy", "when": "editorHasCallHierarchyProvider"},
+    {"key": "f2", "command": "-editor.action.rename", "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"},
+    {"key": "f2", "command": "editor.action.marker.next", "when": "editorFocus"},
+    {"key": "shift+f2", "command": "editor.action.marker.prev", "when": "editorFocus"},
+    {"key": "f4", "command": "editor.action.goToDeclaration", "when": "editorTextFocus"},
+    {"key": "ctrl+enter", "command": "editor.action.goToDeclaration", "when": "editorTextFocus"},
+    {"key": "shift+ctrl+down", "command": "editor.action.moveLinesDownAction", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "shift+ctrl+up", "command": "editor.action.moveLinesUpAction", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+alt+shift+down", "command": "workbench.action.editor.nextChange", "when": "editorTextFocus && !textCompareEditorActive"},
+    {"key": "ctrl+alt+shift+up", "command": "workbench.action.editor.previousChange", "when": "editorTextFocus && !textCompareEditorActive"},
+    {"key": "ctrl+home", "command": "cursorTop", "when": "textInputFocus"},
+    {"key": "ctrl+home", "command": "notebook.focusTop", "when": "notebookEditorFocused && !inputFocus"},
+    {"key": "ctrl+end", "command": "cursorBottom", "when": "textInputFocus"},
+    {"key": "ctrl+shift+m", "command": "editor.action.jumpToBracket", "when": "editorTextFocus"},
+    {"key": "ctrl+end", "command": "notebook.focusBottom", "when": "notebookEditorFocused && !inputFocus"},
+    {"key": "ctrl+shift+t", "command": "java.test.goToTest", "when": "editorTextFocus && java:testRunnerActivated"},
+    {"key": "ctrl+alt+shift+t", "command": "editor.action.refactor", "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"},
+    {"key": "f6", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.move"}},
+    {"key": "shift+f6", "command": "editor.action.rename", "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"},
+    {"key": "shift+f6", "command": "editor.action.changeAll", "when": "!editorHasRenameProvider && editorTextFocus && !editorReadonly"},
+    {"key": "shift+f6", "command": "renameFile", "when": "explorerViewletVisible && filesExplorerFocus"},
+    {"key": "ctrl+f6", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.change.signature", "apply": "ifSingle"}},
+    {"key": "ctrl+alt+m", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.extract.function", "apply": "ifSingle"}},
+    {"key": "ctrl+alt+v", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.extract.variable", "apply": "ifSingle"}},
+    {"key": "ctrl+alt+f", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.extract.field", "apply": "ifSingle"}},
+    {"key": "ctrl+alt+c", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.extract.constant", "apply": "ifSingle"}},
+    {"key": "ctrl+alt+p", "command": "editor.action.codeAction", "when": "editorTextFocus", "args": {"kind": "refactor.introduce.parameter", "apply": "ifSingle"}},
+    {"key": "ctrl+alt+k", "command": "git.commitAll", "when": "!inDebugMode && !terminalFocus"},
+    {"key": "ctrl+shift+k", "command": "git.pushTo", "when": "!inDebugMode && !terminalFocus"},
+    {"key": "ctrl+t", "command": "git.sync"},
+    {"key": "ctrl+alt+z", "command": "git.revertSelectedRanges", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "f4", "command": "git.openFile", "when": "config.git.enabled && isInDiffEditor"},
+    {"key": "alt+0", "command": "workbench.actions.view.problems"},
+    {"key": "alt+numpad0", "command": "workbench.actions.view.problems"},
+    {"key": "alt+1", "command": "workbench.view.explorer", "when": "!explorerViewletFocus"},
+    {"key": "alt+numpad1", "command": "workbench.view.explorer", "when": "!explorerViewletFocus"},
+    {"key": "alt+1", "command": "workbench.action.toggleSidebarVisibility", "when": "explorerViewletFocus"},
+    {"key": "alt+numpad1", "command": "workbench.action.toggleSidebarVisibility", "when": "explorerViewletFocus"},
+    {"key": "alt+3", "command": "workbench.view.search", "when": "!searchViewletVisible"},
+    {"key": "alt+numpad3", "command": "workbench.view.search", "when": "!searchViewletVisible"},
+    {"key": "alt+3", "command": "workbench.action.toggleSidebarVisibility", "when": "searchViewletVisible"},
+    {"key": "alt+numpad3", "command": "workbench.action.toggleSidebarVisibility", "when": "searchViewletVisible"},
+    {"key": "alt+5", "command": "workbench.view.debug", "when": "activeViewlet != 'workbench.view.debug'"},
+    {"key": "alt+numpad5", "command": "workbench.view.debug", "when": "activeViewlet != 'workbench.view.debug'"},
+    {"key": "alt+5", "command": "workbench.action.toggleSidebarVisibility", "when": "activeViewlet == 'workbench.view.debug'"},
+    {"key": "alt+numpad5", "command": "workbench.action.toggleSidebarVisibility", "when": "activeViewlet == 'workbench.view.debug'"},
+    {"key": "alt+9", "command": "workbench.view.scm", "when": "activeViewlet != 'workbench.view.scm'"},
+    {"key": "alt+numpad9", "command": "workbench.view.scm", "when": "activeViewlet != 'workbench.view.scm'"},
+    {"key": "alt+9", "command": "workbench.action.toggleSidebarVisibility", "when": "activeViewlet == 'workbench.view.scm'"},
+    {"key": "alt+numpad9", "command": "workbench.action.toggleSidebarVisibility", "when": "activeViewlet == 'workbench.view.scm'"},
+    {"key": "ctrl+s", "command": "workbench.action.files.saveAll"},
+    {"key": "ctrl+alt+s", "command": "workbench.action.openGlobalSettings"},
+    {"key": "ctrl+alt+shift+s", "command": "workbench.action.tasks.configureTaskRunner"},
+    {"key": "ctrl+tab", "command": "workbench.action.quickOpenNavigateNext", "when": "inQuickOpen"},
+    {"key": "shift+f12", "command": "workbench.action.resetViewLocations"},
+    {"key": "ctrl+d", "command": "workbench.files.action.compareFileWith", "when": "filesExplorerFocus && !explorerResourceIsFolder && !inputFocus && !listMultiSelection"},
+    {"key": "ctrl+d", "command": "compareSelected", "when": "filesExplorerFocus && !explorerResourceIsFolder && !inputFocus && listDoubleSelection"},
+    {"key": "ctrl+shift+tab", "command": "workbench.action.compareEditor.focusOtherSide", "when": "activeCompareEditorCanSwap"},
+    {"key": "f7", "command": "workbench.action.compareEditor.nextChange", "when": "textCompareEditorVisible"},
+    {"key": "shift+f7", "command": "workbench.action.compareEditor.previousChange", "when": "textCompareEditorVisible"},
+    {"key": "f7", "command": "merge-conflict.next", "when": "merge-conflict"},
+    {"key": "shift+f7", "command": "merge-conflict.previous", "when": "merge-conflict"},
+    {"key": "alt+ctrl+enter", "command": "editor.action.insertLineBefore", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "alt+ctrl+enter", "command": "notebook.cell.execute", "when": "notebookCellListFocused && notebookMissingKernelExtension && !notebookCellExecuting && notebookCellType == 'code' || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelCount > 0 || notebookCellListFocused && !notebookCellExecuting && notebookCellType == 'code' && notebookKernelSourceCount > 0"},
+    {"key": "alt+ctrl+enter", "command": "notebook.cell.quitEdit", "when": "inputFocus && notebookEditorFocused && notebookCellType == 'markup'"},
+    {"key": "shift+ctrl+enter", "command": "editor.action.insertLineAfter", "when": "editorTextFocus && !editorReadonly && !suggestWidgetVisible"},
+    {"key": "shift+ctrl+enter", "command": "notebook.cell.insertCodeCellAbove", "when": "notebookCellListFocused && !inputFocus"},
+    {"key": "alt+f12", "command": "workbench.action.terminal.focus", "when": "!terminalFocus"},
+    {"key": "alt+f12", "command": "workbench.action.terminal.toggleTerminal", "when": "terminalFocus"},
+    {"key": "ctrl+shift+alt+j", "command": "editor.action.selectHighlights", "when": "editorFocus"},
+    {"key": "alt+left", "command": "workbench.action.terminal.focusPrevious", "when": "terminalTabsFocus"},
+    {"key": "alt+right", "command": "workbench.action.terminal.focusNext", "when": "terminalTabsFocus"},
+    {"key": "enter", "command": "list.select", "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsFolder && !inputFocus"},
+    {"key": "f4", "command": "explorer.openAndPassFocus", "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsFolder && !inputFocus"},
+    {"key": "enter", "command": "notebook.cell.edit", "when": "notebookCellListFocused && notebookEditable && !inputFocus"},
+    {"key": "alt+home", "command": "breadcrumbs.focusAndSelect", "when": "breadcrumbsPossible && breadcrumbsVisible"},
+    {"key": "ctrl+alt+n", "command": "editor.action.codeAction", "when": "editorTextFocus && !editorReadonly", "args": {"kind": "refactor.inline"}},
+    {"key": "ctrl+f3", "command": "editor.action.nextSelectionMatchFindAction", "when": "editorFocus"},
+    {"key": "ctrl+shift+f3", "command": "editor.action.previousSelectionMatchFindAction", "when": "editorFocus"},
+    {"key": "shift+alt+g", "command": "editor.action.insertCursorAtEndOfEachLineSelected", "when": "editorTextFocus"},
+    {"key": "ctrl+shift+alt+v", "command": "editor.action.pasteAsText", "when": "editorTextFocus && !editorReadonly"},
+    {"key": "ctrl+alt+down", "command": "search.action.focusNextSearchResult", "when": "hasSearchResult"},
+    {"key": "ctrl+alt+up", "command": "search.action.focusPreviousSearchResult", "when": "hasSearchResult"},
+
+    {
+        "key": "ctrl+`",
+        "command": "-workbench.action.selectTheme"
+    },
+    {
+        "key": "shift+enter",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u001b\r"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "-workbench.action.quickOpen"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "-thunder-client.change-env",
+        "when": "activeWebviewPanelId == 'tc.env-view' || activeWebviewPanelId == 'tc.request-view' || activeWebviewPanelId == 'tc.runcol-view'"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "-editor.action.toggleScreenReaderAccessibilityMode",
+        "when": "accessibilityHelpIsShown"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "-workbench.action.quickOpenNavigateNextInFilePicker",
+        "when": "inFilesPicker && inQuickOpen"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "-workbench.action.quickOpenNavigateNextInRecentFilesPicker",
+        "when": "inQuickOpen"
+    },
+
+    // JetBrains original defaults (Linux, 'Default for XWin') that the IntelliJ Keybindings extension misses or maps differently
+    {"key":"ctrl+e","command":"workbench.action.openPreviousEditorFromHistory","when":"!terminalFocus && !inQuickOpen"},
+    {"key":"ctrl+shift+e","command":"workbench.action.navigateToLastEditLocation","when":"!terminalFocus && !inQuickOpen"},
+    {"key":"ctrl+shift+alt+n","command":"workbench.action.showAllSymbols","when":"!terminalFocus"},
+    {"key":"shift+f10","command":"workbench.action.debug.run","when":"!terminalFocus && !inDebugMode"},
+    {"key":"shift+f10","command":"python.execInTerminal","when":"editorTextFocus && editorLangId == 'python' && !inDebugMode"},
+    {"key":"shift+f9","command":"workbench.action.debug.start","when":"!terminalFocus && !inDebugMode"},
+    {"key":"ctrl+shift+f10","command":"workbench.action.debug.run","when":"!terminalFocus && !inDebugMode"},
+    {"key":"ctrl+shift+f10","command":"python.execInTerminal","when":"editorTextFocus && editorLangId == 'python'"},
+    {"key":"ctrl+shift+f10","command":"java.debug.runJavaFile","when":"editorTextFocus && editorLangId == 'java'"},
+    {"key":"shift+alt+f10","command":"workbench.action.debug.selectandstart","when":"!terminalFocus"},
+    {"key":"shift+alt+f9","command":"workbench.action.debug.selectandstart","when":"!terminalFocus"},
+    {"key":"ctrl+f5","command":"workbench.action.debug.restart","when":"inDebugMode"},
+    {"key":"shift+alt+9","command":"editor.debug.action.runToCursor","when":"editorTextFocus && debugState == 'stopped'"},
+    {"key":"ctrl+alt+8","command":"editor.debug.action.selectionToRepl","when":"editorTextFocus && debugState == 'stopped'"},
+    {"key":"shift+f7","command":"editor.debug.action.stepIntoTargets","when":"editorTextFocus && debugState == 'stopped'"},
+    {"key":"alt+f10","command":"workbench.action.debug.callStackTop","when":"debugState == 'stopped'"},
+    {"key":"alt+insert","command":"explorer.newFile","when":"filesExplorerFocus && !inputFocus"},
+    {"key":"ctrl+shift+f12","command":"runCommands","args":{"commands":["workbench.action.closeSidebar","workbench.action.closePanel","workbench.action.closeAuxiliaryBar"]}},
+    {"key":"alt+up","command":"-editor.action.moveLinesUpAction"},
+    {"key":"alt+down","command":"-editor.action.moveLinesDownAction"},
+    {"key":"alt+up","command":"vim.remap","args":{"after":["[","m"]},"when":"editorTextFocus && vim.active && vim.mode != 'Insert'"},
+    {"key":"alt+down","command":"vim.remap","args":{"after":["]","m"]},"when":"editorTextFocus && vim.active && vim.mode != 'Insert'"},
+    {"key":"ctrl+shift+space","command":"editor.action.triggerSuggest","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+j","command":"editor.action.insertSnippet","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+alt+j","command":"editor.action.surroundWithSnippet","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+alt+t","command":"editor.action.surroundWithSnippet","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+shift+alt+b","command":"editor.action.surroundWithSnippet","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+enter","command":"lineBreakInsert","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+alt+i","command":"editor.action.reindentselectedlines","when":"editorTextFocus && !editorReadonly"},
+    {"key":"ctrl+h","command":"editor.showTypeHierarchy","when":"editorTextFocus && editorHasTypeHierarchyProvider"},
+    {"key":"ctrl+shift+t","command":"testing.goToRelatedTest","when":"editorTextFocus && editorLangId != 'java'"},
+    {"key":"ctrl+alt+7","command":"editor.action.referenceSearch.trigger","when":"editorTextFocus && editorHasReferenceProvider"},
+    {"key":"ctrl+shift+f7","command":"editor.action.wordHighlight.trigger","when":"editorTextFocus"},
+    {"key":"alt+f3","command":"actions.find","when":"editorFocus || editorIsOpen"},
+    {"key":"ctrl+l","command":"editor.action.nextMatchFindAction","when":"editorFocus"},
+    {"key":"ctrl+shift+l","command":"editor.action.previousMatchFindAction","when":"editorFocus"},
+    {"key":"alt+f1","command":"workbench.files.action.showActiveFileInExplorer","when":"!terminalFocus"},
+    {"key":"shift+f4","command":"workbench.action.copyEditorToNewWindow","when":"editorTextFocus"},
+    {"key":"ctrl+shift+c","command":"copyFilePath","when":"editorTextFocus"},
+    {"key":"ctrl+shift+alt+c","command":"copyRelativeFilePath","when":"editorTextFocus"},
+    {"key":"alt+0","command":"workbench.view.scm"},
+    {"key":"alt+4","command":"workbench.debug.action.toggleRepl"},
+    {"key":"alt+6","command":"workbench.actions.view.problems"},
+    {"key":"ctrl+t","command":"git.pull","when":"!terminalFocus"},
+    {"key":"alt+`","command":"workbench.action.quickOpen","args":">Git: ","when":"!terminalFocus"},
+    {"key":"escape","command":"workbench.action.focusActiveEditorGroup","when":"sideBarFocus && listFocus && !inputFocus && !treeFindOpen && !explorerResourceCut"},
+    {"key":"shift+alt+up","command":"editor.action.moveLinesUpAction","when":"editorTextFocus && !editorReadonly"},
+    {"key":"shift+alt+down","command":"editor.action.moveLinesDownAction","when":"editorTextFocus && !editorReadonly"},
+
+    // JetBrains Alt-keys (from dotfiles/shared/jetbrains/Alt-keys.intellij.xml)
+    {"key":"alt+f","command":"workbench.action.quickOpen","when":"!terminalFocus"},
+    {"key":"alt+c","command":"workbench.action.showAllSymbols","when":"!terminalFocus"},
+    {"key":"alt+s","command":"workbench.action.showAllSymbols","when":"!terminalFocus"},
+    {"key":"alt+e","command":"workbench.action.openPreviousEditorFromHistory","when":"!terminalFocus"},
+    {"key":"alt+l","command":"workbench.action.navigateToLastEditLocation","when":"!terminalFocus"},
+    {"key":"alt+p","command":"workbench.action.showCommands","when":"!terminalFocus"},
+    {"key":"ctrl+shift+a","command":"workbench.action.showCommands"},
+    {"key":"shift shift","command":"workbench.action.quickOpen"},
+    {"key":"alt+a","command":"editor.action.quickFix","when":"editorTextFocus && !editorReadonly"},
+    {"key":"alt+r","command":"editor.action.rename","when":"editorTextFocus && !editorReadonly"},
+    {"key":"alt+r","command":"renameFile","when":"filesExplorerFocus && !inputFocus"},
+    {"key":"alt+i","command":"editor.action.sourceAction","when":"editorTextFocus && !editorReadonly"},
+    {"key":"alt+i","command":"explorer.newFile","when":"filesExplorerFocus && !inputFocus"},
+    {"key":"alt+x","command":"workbench.action.debug.run","when":"!terminalFocus && !inDebugMode"},
+    {"key":"alt+x","command":"python.execInTerminal","when":"editorTextFocus && editorLangId == 'python' && !inDebugMode"},
+    {"key":"alt+d","command":"workbench.action.debug.start","when":"!terminalFocus && !inDebugMode"},
+    {"key":"alt+d","command":"workbench.action.debug.continue","when":"!terminalFocus && debugState == 'stopped'"},
+    {"key":"alt+q","command":"workbench.action.debug.stop","when":"!terminalFocus && inDebugMode"},
+    {"key":"alt+b","command":"editor.debug.action.toggleBreakpoint","when":"editorTextFocus"},
+    {"key":"shift+alt+x","command":"workbench.action.debug.run","when":"!terminalFocus && !inDebugMode"},
+    {"key":"shift+alt+x","command":"python.execInTerminal","when":"editorTextFocus && editorLangId == 'python'"},
+    {"key":"shift+alt+x","command":"java.debug.runJavaFile","when":"editorTextFocus && editorLangId == 'java'"},
+    {"key":"alt+v","command":"workbench.action.splitEditorRight","when":"!terminalFocus"},
+    {"key":"alt+h","command":"workbench.action.splitEditorDown","when":"!terminalFocus"},
+    {"key":"alt+n","command":"workbench.action.moveEditorToNextGroup","when":"!terminalFocus"},
+    {"key":"alt+n","command":"workbench.action.moveEditorToPreviousGroup","when":"!terminalFocus && multipleEditorGroups && activeEditorGroupLast"},
+    {"key":"shift+alt+n","command":"workbench.action.joinAllGroups","when":"!terminalFocus"},
+    {"key":"shift+alt+w","command":"workbench.action.closeOtherEditors","when":"!terminalFocus"},
+    {"key":"shift+alt+q","command":"workbench.action.closeActiveEditor","when":"!terminalFocus"},
+    {"key":"alt+u","command":"workbench.action.reopenClosedEditor","when":"!terminalFocus"},
+    {"key":"alt+t","command":"workbench.action.terminal.toggleTerminal"},
+    {"key":"alt+z","command":"runCommands","args":{"commands":["workbench.action.closeSidebar","workbench.action.closePanel","workbench.action.closeAuxiliaryBar"]}},
+    {"key":"alt+k","command":"workbench.view.scm","when":"!terminalFocus"},
+    {"key":"shift+alt+k","command":"claude-vscode.insertAtMention","when":"editorTextFocus"},
+    {"key":"alt+o","command":"workbench.action.gotoSymbol","when":"!terminalFocus"},
+
+    // Vim layer (from .ideavimrc sethandler): Ctrl+D/U/O/I/R/V are Vim outside insert mode, Ctrl+H/J/K/L move between splits in normal mode
+    {"key":"ctrl+d","command":"-extension.vim_ctrl+d"},
+    {"key":"ctrl+d","command":"extension.vim_ctrl+d","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+u","command":"-extension.vim_ctrl+u"},
+    {"key":"ctrl+u","command":"extension.vim_ctrl+u","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+o","command":"-extension.vim_ctrl+o"},
+    {"key":"ctrl+o","command":"extension.vim_ctrl+o","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+i","command":"-extension.vim_ctrl+i"},
+    {"key":"ctrl+i","command":"extension.vim_ctrl+i","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+r","command":"-extension.vim_ctrl+r"},
+    {"key":"ctrl+r","command":"extension.vim_ctrl+r","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+v","command":"-extension.vim_ctrl+v"},
+    {"key":"ctrl+v","command":"extension.vim_ctrl+v","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+h","command":"workbench.action.focusLeftGroup","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode == 'Normal'"},
+    {"key":"ctrl+j","command":"workbench.action.focusBelowGroup","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode == 'Normal'"},
+    {"key":"ctrl+k","command":"workbench.action.focusAboveGroup","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode == 'Normal'"},
+    {"key":"ctrl+l","command":"workbench.action.focusRightGroup","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode == 'Normal'"},
+    {"key":"tab","command":"-extension.vim_tab"},
+    {"key":"shift+tab","command":"-extension.vim_shift+tab"},
+    {"key":"ctrl+left","command":"-extension.vim_ctrl+left"},
+    {"key":"ctrl+right","command":"-extension.vim_ctrl+right"}
+]
+/*
+
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "command": "editor.action.clipboardCopyAction",
+        "key": "ctrl+c"
+    },
+    {
+        "command": "editor.action.clipboardCopyAction",
+        "key": "ctrl+[Insert]"
+    },
+    {
+        "command": "editor.action.clipboardCutAction",
+        "key": "ctrl+x"
+    },
+    {
+        "command": "editor.action.clipboardCutAction",
+        "key": "shift+[Delete]"
+    },
+    {
+        "command": "editor.action.clipboardPasteAction",
+        "key": "ctrl+v"
+    },
+    {
+        "command": "editor.action.clipboardPasteAction",
+        "key": "shift+[Insert]"
+    },
+    {
+        "command": "redo",
+        "key": "shift+ctrl+z"
+    },
+    {
+        "command": "redo",
+        "key": "shift+alt+[Backspace]"
+    },
+    {
+        "command": "undo",
+        "key": "ctrl+z"
+    },
+    {
+        "command": "undo",
+        "key": "alt+[Backspace]"
+    },
+    {
+        "command": "workbench.view.debug",
+        "key": "alt+5"
+    },
+    {
+        "command": "workbench.action.navigateBack",
+        "key": "ctrl+alt+[ArrowLeft]"
+    },
+    {
+        "command": "references-view.showCallHierarchy",
+        "key": "ctrl+alt+h",
+        "when": "editorHasCallHierarchyProvider"
+    },
+    {
+        "command": "git.commitAll",
+        "key": "ctrl+k",
+        "when": "!inDebugMode && !terminalFocus"
+    },
+    {
+        "command": "workbench.view.debug",
+        "key": "shift+alt+f9"
+    },
+    {
+        "command": "workbench.action.closeActiveEditor",
+        "key": "ctrl+f4"
+    },
+    {
+        "command": "editor.action.triggerSuggest",
+        "key": "ctrl+[Space]",
+        "when": "editorHasCompletionItemProvider && textInputFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.foldAll",
+        "key": "shift+ctrl+[NumpadSubtract]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.foldAll",
+        "key": "shift+ctrl+[Minus]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.fold",
+        "key": "ctrl+[NumpadSubtract]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.fold",
+        "key": "ctrl+[Minus]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.foldRecursively",
+        "key": "ctrl+alt+[NumpadSubtract]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.foldRecursively",
+        "key": "ctrl+alt+[Minus]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.action.blockComment",
+        "key": "shift+ctrl+[Slash]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.blockComment",
+        "key": "shift+ctrl+[NumpadDivide]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.commentLine",
+        "key": "ctrl+[Slash]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.commentLine",
+        "key": "ctrl+[NumpadDivide]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "workbench.action.tasks.build",
+        "key": "ctrl+f9"
+    },
+    {
+        "command": "copyFilePath",
+        "key": "shift+ctrl+c",
+        "when": "!editorFocus"
+    },
+    {
+        "command": "workbench.action.debug.run",
+        "key": "shift+f9",
+        "when": "debuggersAvailable"
+    },
+    {
+        "command": "merge-conflict.accept.current",
+        "key": "shift+alt+[ArrowRight]",
+        "when": "isInDiffEditor"
+    },
+    {
+        "command": "merge-conflict.accept.incoming",
+        "key": "shift+alt+[ArrowLeft]",
+        "when": "isInDiffEditor"
+    },
+    {
+        "command": "workbench.action.quickOpenNavigateNext",
+        "key": "ctrl+[Tab]",
+        "when": "inQuickOpen"
+    },
+    {
+        "command": "workbench.action.quickOpenNavigateNext",
+        "key": "ctrl+[Tab]"
+    },
+    {
+        "command": "git.openChange",
+        "key": "ctrl+d"
+    },
+    {
+        "command": "editor.action.goToDeclaration",
+        "key": "f4",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "workbench.action.files.showOpenedFileInNewWindow",
+        "key": "shift+f4",
+        "when": "emptyWorkspaceSupport"
+    },
+    {
+        "command": "acceptSelectedSuggestion",
+        "key": "shift+ctrl+[Enter]",
+        "when": "suggestWidgetVisible && textInputFocus"
+    },
+    {
+        "command": "editor.action.deleteLines",
+        "key": "ctrl+y",
+        "when": "textInputFocus && !editorReadonly"
+    },
+    {
+        "command": "deleteWordRight",
+        "key": "ctrl+[Delete]",
+        "when": "textInputFocus && !editorReadonly"
+    },
+    {
+        "command": "deleteWordLeft",
+        "key": "ctrl+[Backspace]",
+        "when": "textInputFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.copyLinesDownAction",
+        "key": "ctrl+d",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.joinLines",
+        "key": "shift+ctrl+j",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "cursorLineEnd",
+        "key": "[End]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorLineEndSelect",
+        "key": "shift+[End]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorLineStart",
+        "key": "[Home]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorLineStartSelect",
+        "key": "shift+[Home]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorBottom",
+        "key": "ctrl+[PageDown]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorBottomSelect",
+        "key": "shift+ctrl+[PageDown]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorTop",
+        "key": "ctrl+[PageUp]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorTopSelect",
+        "key": "shift+ctrl+[PageUp]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorWordRight",
+        "key": "ctrl+[ArrowRight]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorWordRightSelect",
+        "key": "shift+ctrl+[ArrowRight]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorPageDown",
+        "key": "[PageDown]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorPageDownSelect",
+        "key": "shift+[PageDown]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorPageUp",
+        "key": "[PageUp]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorPageUpSelect",
+        "key": "shift+[PageUp]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorWordLeft",
+        "key": "ctrl+[ArrowLeft]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorWordLeftSelect",
+        "key": "shift+ctrl+[ArrowLeft]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "editor.action.smartSelect.grow",
+        "key": "ctrl+w",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "lineBreakInsert",
+        "key": "ctrl+[Enter]",
+        "when": "textInputFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.insertLineAfter",
+        "key": "shift+[Enter]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.insertLineBefore",
+        "key": "ctrl+alt+[Enter]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "cursorBottom",
+        "key": "ctrl+[End]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "cursorTop",
+        "key": "ctrl+[Home]",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "editor.action.toggleColumnSelection",
+        "key": "shift+alt+[Insert]"
+    },
+    {
+        "command": "editor.action.smartSelect.shrink",
+        "key": "shift+ctrl+w",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "editor.debug.action.selectionToRepl",
+        "key": "alt+f8",
+        "when": "debuggersAvailable && editorHasSelection"
+    },
+    {
+        "command": "editor.unfoldAll",
+        "key": "shift+ctrl+[NumpadAdd]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.unfoldAll",
+        "key": "shift+ctrl+[Equal]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.unfold",
+        "key": "ctrl+[NumpadAdd]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.unfold",
+        "key": "ctrl+[Equal]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.unfoldRecursively",
+        "key": "ctrl+alt+[NumpadAdd]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "editor.unfoldRecursively",
+        "key": "ctrl+alt+[Equal]",
+        "when": "editorTextFocus && foldingEnabled"
+    },
+    {
+        "command": "workbench.action.gotoSymbol",
+        "key": "ctrl+f12",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "workbench.action.findInFiles",
+        "key": "shift+ctrl+f"
+    },
+    {
+        "command": "editor.action.nextMatchFindAction",
+        "key": "f3",
+        "when": "editorFocus"
+    },
+    {
+        "command": "editor.action.nextMatchFindAction",
+        "key": "f3",
+        "when": "editorFocus && findInputFocussed"
+    },
+    {
+        "command": "editor.action.nextMatchFindAction",
+        "key": "ctrl+l",
+        "when": "editorFocus"
+    },
+    {
+        "command": "editor.action.nextMatchFindAction",
+        "key": "ctrl+l",
+        "when": "editorFocus && findInputFocussed"
+    },
+    {
+        "command": "editor.action.previousMatchFindAction",
+        "key": "shift+f3",
+        "when": "editorFocus"
+    },
+    {
+        "command": "editor.action.previousMatchFindAction",
+        "key": "shift+f3",
+        "when": "editorFocus && findInputFocussed"
+    },
+    {
+        "command": "editor.action.previousMatchFindAction",
+        "key": "shift+ctrl+l",
+        "when": "editorFocus"
+    },
+    {
+        "command": "editor.action.previousMatchFindAction",
+        "key": "shift+ctrl+l",
+        "when": "editorFocus && findInputFocussed"
+    },
+    {
+        "command": "references-view.findReferences",
+        "key": "alt+f7",
+        "when": "editorHasReferenceProvider"
+    },
+    {
+        "command": "workbench.action.navigateForward",
+        "key": "ctrl+alt+[ArrowRight]"
+    },
+    {
+        "command": "workbench.action.files.newUntitledFile",
+        "key": "alt+[Insert]"
+    },
+    {
+        "command": "git.pushTo",
+        "key": "ctrl+alt+k",
+        "when": "!inDebugMode && !terminalFocus"
+    },
+    {
+        "command": "workbench.action.showCommands",
+        "key": "shift+ctrl+a"
+    },
+    {
+        "command": "workbench.action.showAllSymbols",
+        "key": "ctrl+n"
+    },
+    {
+        "command": "workbench.action.quickOpen",
+        "key": "shift+ctrl+n"
+    },
+    {
+        "command": "editor.action.goToImplementation",
+        "key": "ctrl+alt+b",
+        "when": "editorHasImplementationProvider && editorTextFocus && !isInEmbeddedEditor"
+    },
+    {
+        "command": "workbench.action.gotoLine",
+        "key": "ctrl+g"
+    },
+    {
+        "command": "editor.action.marker.next",
+        "key": "f2",
+        "when": "editorFocus"
+    },
+    {
+        "command": "editor.action.marker.prev",
+        "key": "shift+f2",
+        "when": "editorFocus"
+    },
+    {
+        "command": "workbench.action.gotoSymbol",
+        "key": "shift+ctrl+alt+n",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "editor.action.goToTypeDefinition",
+        "key": "shift+ctrl+b",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "workbench.action.toggleSidebarVisibility",
+        "key": "shift+[Escape]"
+    },
+    {
+        "command": "workbench.action.maximizeEditor",
+        "key": "shift+ctrl+f12"
+    },
+    {
+        "command": "workbench.action.navigateToLastEditLocation",
+        "key": "shift+ctrl+[Backspace]"
+    },
+    {
+        "command": "editor.action.moveLinesDownAction",
+        "key": "shift+alt+[ArrowDown]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.moveLinesUpAction",
+        "key": "shift+alt+[ArrowUp]",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "workbench.action.files.newUntitledFile",
+        "key": "shift+ctrl+alt+[Insert]"
+    },
+    {
+        "command": "workbench.action.compareEditor.nextChange",
+        "key": "f7",
+        "when": "textCompareEditorVisible"
+    },
+    {
+        "command": "workbench.action.nextEditor",
+        "key": "alt+[ArrowRight]"
+    },
+    {
+        "command": "editor.action.organizeImports",
+        "key": "ctrl+alt+o",
+        "when": "editorTextFocus && !editorReadonly && supportedCodeAction =~ /(\\s|^)source\\.organizeImports\\b/"
+    },
+    {
+        "command": "editor.action.triggerParameterHints",
+        "key": "ctrl+p",
+        "when": "editorHasSignatureHelpProvider && editorTextFocus"
+    },
+    {
+        "command": "workbench.action.compareEditor.previousChange",
+        "key": "shift+f7",
+        "when": "textCompareEditorVisible"
+    },
+    {
+        "command": "workbench.action.previousEditor",
+        "key": "alt+[ArrowLeft]"
+    },
+    {
+        "command": "editor.action.previewDeclaration",
+        "key": "shift+ctrl+i"
+    },
+    {
+        "command": "editor.action.showHover",
+        "key": "ctrl+q",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "workbench.action.openRecent",
+        "key": "ctrl+e",
+        "when": "!inQuickOpen"
+    },
+    {
+        "command": "workbench.action.openPreviousEditorFromHistory",
+        "key": "ctrl+e",
+        "when": "inQuickOpen"
+    },
+    {
+        "command": "editor.action.formatDocument",
+        "key": "ctrl+alt+l",
+        "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly && !inCompositeEditor"
+    },
+    {
+        "command": "editor.action.rename",
+        "key": "shift+f6",
+        "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "editor.action.startFindReplaceAction",
+        "key": "ctrl+r",
+        "when": "editorFocus || editorIsOpen"
+    },
+    {
+        "command": "workbench.action.replaceInFiles",
+        "key": "shift+ctrl+r"
+    },
+    {
+        "command": "workbench.action.debug.continue",
+        "key": "f9",
+        "when": "inDebugMode"
+    },
+    {
+        "command": "workbench.action.tasks.reRunTask",
+        "key": "shift+f10"
+    },
+    {
+        "command": "editor.debug.action.runToCursor",
+        "key": "alt+f9",
+        "when": "debugState == 'stopped'"
+    },
+    {
+        "command": "workbench.action.files.saveAll",
+        "key": "ctrl+s"
+    },
+    {
+        "command": "workbench.action.showCommands",
+        "key": "shift shift"
+    },
+    {
+        "command": "editor.action.selectHighlights",
+        "key": "shift+ctrl+alt+j",
+        "when": "editorFocus"
+    },
+    {
+        "command": "editor.action.addSelectionToNextFindMatch",
+        "key": "alt+j",
+        "when": "editorFocus"
+    },
+    {
+        "command": "workbench.action.showErrorsWarnings",
+        "key": "ctrl+f1",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "editor.action.quickFix",
+        "key": "alt+[Enter]",
+        "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "breadcrumbs.focus",
+        "key": "alt+[Home]",
+        "when": "breadcrumbsPossible"
+    },
+    {
+        "command": "workbench.action.tasks.configureTaskRunner",
+        "key": "shift+ctrl+alt+s"
+    },
+    {
+        "command": "workbench.action.openGlobalSettings",
+        "key": "ctrl+alt+s"
+    },
+    {
+        "command": "editor.action.referenceSearch.trigger",
+        "key": "ctrl+alt+f7",
+        "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor"
+    },
+    {
+        "command": "workbench.action.debug.stepInto",
+        "key": "f7",
+        "when": "debugState != 'inactive'"
+    },
+    {
+        "command": "workbench.action.debug.stepOut",
+        "key": "shift+f8",
+        "when": "debugState == 'stopped'"
+    },
+    {
+        "command": "workbench.action.debug.stepOver",
+        "key": "f8",
+        "when": "debugState == 'stopped'"
+    },
+    {
+        "command": "editor.debug.action.toggleBreakpoint",
+        "key": "ctrl+f8",
+        "when": "debuggersAvailable && editorTextFocus"
+    },
+    {
+        "command": "java.action.showTypeHierarchy",
+        "key": "ctrl+h",
+        "when": "editorLangId == java && editorTextFocus"
+    },
+    {
+        "command": "cursorUndo",
+        "key": "shift+alt+j",
+        "when": "textInputFocus"
+    },
+    {
+        "command": "git.revertSelectedRanges",
+        "key": "ctrl+alt+z",
+        "when": "editorTextFocus && !editorReadonly"
+    },
+    {
+        "command": "git.sync",
+        "key": "ctrl+t"
+    },
+    {
+        "command": "editor.action.dirtydiff.previous",
+        "key": "shift+ctrl+alt+[ArrowUp]",
+        "when": "editorTextFocus"
+    },
+    {
+        "command": "workbench.view.debug",
+        "key": "shift+ctrl+f8"
+    },
+    {
+        "command": "-editor.action.clipboardCopyAction",
+        "key": "ctrl+insert"
+    },
+    {
+        "command": "-editor.action.clipboardCutAction",
+        "key": "shift+delete"
+    },
+    {
+        "command": "-editor.action.clipboardPasteAction",
+        "key": "shift+insert"
+    },
+    {
+        "command": "-redo",
+        "key": "ctrl+shift+z"
+    },
+    {
+        "command": "-redo",
+        "key": "ctrl+y"
+    },
+    {
+        "command": "-workbench.view.debug",
+        "key": "ctrl+shift+d"
+    },
+    {
+        "command": "-workbench.action.navigateBack",
+        "key": "alt+left"
+    },
+    {
+        "command": "-references-view.showCallHierarchy",
+        "key": "shift+alt+h"
+    },
+    {
+        "command": "-git.commitAll",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.closeActiveEditor",
+        "key": "ctrl+w"
+    },
+    {
+        "command": "-editor.action.triggerSuggest",
+        "key": "ctrl+i"
+    },
+    {
+        "command": "-editor.action.triggerSuggest",
+        "key": "ctrl+space"
+    },
+    {
+        "command": "-editor.foldAll",
+        "key": "ctrl+k ctrl+0"
+    },
+    {
+        "command": "-editor.fold",
+        "key": "ctrl+shift+["
+    },
+    {
+        "command": "-editor.foldRecursively",
+        "key": "ctrl+k ctrl+["
+    },
+    {
+        "command": "-editor.action.blockComment",
+        "key": "shift+alt+a"
+    },
+    {
+        "command": "-editor.action.commentLine",
+        "key": "ctrl+/"
+    },
+    {
+        "command": "-workbench.action.tasks.build",
+        "key": "ctrl+shift+b"
+    },
+    {
+        "command": "-copyFilePath",
+        "key": "shift+alt+c"
+    },
+    {
+        "command": "-workbench.action.debug.run",
+        "key": "ctrl+f5"
+    },
+    {
+        "command": "-merge-conflict.accept.current",
+        "key": ""
+    },
+    {
+        "command": "-merge-conflict.accept.incoming",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.quickOpenNavigateNext",
+        "key": ""
+    },
+    {
+        "command": "-git.openChange",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.goToDeclaration",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.files.showOpenedFileInNewWindow",
+        "key": "ctrl+k o"
+    },
+    {
+        "command": "-acceptSelectedSuggestion",
+        "key": "enter"
+    },
+    {
+        "command": "-editor.action.deleteLines",
+        "key": "ctrl+shift+k"
+    },
+    {
+        "command": "-deleteWordRight",
+        "key": "ctrl+delete"
+    },
+    {
+        "command": "-deleteWordLeft",
+        "key": "ctrl+backspace"
+    },
+    {
+        "command": "-editor.action.copyLinesDownAction",
+        "key": "shift+alt+down"
+    },
+    {
+        "command": "-editor.action.joinLines",
+        "key": ""
+    },
+    {
+        "command": "-cursorLineEnd",
+        "key": ""
+    },
+    {
+        "command": "-cursorLineEndSelect",
+        "key": ""
+    },
+    {
+        "command": "-cursorLineStart",
+        "key": ""
+    },
+    {
+        "command": "-cursorLineStartSelect",
+        "key": ""
+    },
+    {
+        "command": "-cursorBottom",
+        "key": "ctrl+end"
+    },
+    {
+        "command": "-cursorBottomSelect",
+        "key": "ctrl+shift+end"
+    },
+    {
+        "command": "-cursorTop",
+        "key": "ctrl+home"
+    },
+    {
+        "command": "-cursorTopSelect",
+        "key": "ctrl+shift+home"
+    },
+    {
+        "command": "-cursorWordRight",
+        "key": ""
+    },
+    {
+        "command": "-cursorWordRightSelect",
+        "key": ""
+    },
+    {
+        "command": "-cursorPageDown",
+        "key": "pagedown"
+    },
+    {
+        "command": "-cursorPageDownSelect",
+        "key": "shift+pagedown"
+    },
+    {
+        "command": "-cursorPageUp",
+        "key": "pageup"
+    },
+    {
+        "command": "-cursorPageUpSelect",
+        "key": "shift+pageup"
+    },
+    {
+        "command": "-cursorWordLeft",
+        "key": "ctrl+left"
+    },
+    {
+        "command": "-cursorWordLeftSelect",
+        "key": "ctrl+shift+left"
+    },
+    {
+        "command": "-editor.action.smartSelect.grow",
+        "key": ""
+    },
+    {
+        "command": "-lineBreakInsert",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.insertLineAfter",
+        "key": "ctrl+enter"
+    },
+    {
+        "command": "-editor.action.insertLineBefore",
+        "key": "ctrl+shift+enter"
+    },
+    {
+        "command": "-editor.action.toggleColumnSelection",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.smartSelect.shrink",
+        "key": "shift+alt+left"
+    },
+    {
+        "command": "-editor.debug.action.selectionToRepl",
+        "key": ""
+    },
+    {
+        "command": "-editor.unfoldAll",
+        "key": "ctrl+k ctrl+j"
+    },
+    {
+        "command": "-editor.unfold",
+        "key": "ctrl+shift+]"
+    },
+    {
+        "command": "-editor.unfoldRecursively",
+        "key": "ctrl+k ctrl+]"
+    },
+    {
+        "command": "-workbench.action.gotoSymbol",
+        "key": "ctrl+shift+o"
+    },
+    {
+        "command": "-workbench.action.findInFiles",
+        "key": "ctrl+shift+f"
+    },
+    {
+        "command": "-editor.action.nextMatchFindAction",
+        "key": "enter"
+    },
+    {
+        "command": "-editor.action.previousMatchFindAction",
+        "key": "shift+enter"
+    },
+    {
+        "command": "-references-view.findReferences",
+        "key": "shift+alt+f12"
+    },
+    {
+        "command": "-workbench.action.navigateForward",
+        "key": "alt+right"
+    },
+    {
+        "command": "-workbench.action.files.newUntitledFile",
+        "key": "ctrl+n"
+    },
+    {
+        "command": "-git.pushTo",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.showCommands",
+        "key": "f1"
+    },
+    {
+        "command": "-workbench.action.showCommands",
+        "key": "ctrl+shift+p"
+    },
+    {
+        "command": "-workbench.action.showAllSymbols",
+        "key": "ctrl+t"
+    },
+    {
+        "command": "-workbench.action.quickOpen",
+        "key": "ctrl+p"
+    },
+    {
+        "command": "-workbench.action.quickOpen",
+        "key": "ctrl+r"
+    },
+    {
+        "command": "-editor.action.goToImplementation",
+        "key": "ctrl+f12"
+    },
+    {
+        "command": "-editor.action.marker.next",
+        "key": "alt+f8"
+    },
+    {
+        "command": "-editor.action.marker.prev",
+        "key": "shift+alt+f8"
+    },
+    {
+        "command": "-editor.action.goToTypeDefinition",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.toggleSidebarVisibility",
+        "key": "ctrl+b"
+    },
+    {
+        "command": "-workbench.action.maximizeEditor",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.navigateToLastEditLocation",
+        "key": "ctrl+k ctrl+q"
+    },
+    {
+        "command": "-editor.action.moveLinesDownAction",
+        "key": "alt+down"
+    },
+    {
+        "command": "-editor.action.moveLinesUpAction",
+        "key": "alt+up"
+    },
+    {
+        "command": "-workbench.action.compareEditor.nextChange",
+        "key": "alt+f5"
+    },
+    {
+        "command": "-workbench.action.nextEditor",
+        "key": "ctrl+pagedown"
+    },
+    {
+        "command": "-editor.action.organizeImports",
+        "key": "shift+alt+o"
+    },
+    {
+        "command": "-editor.action.triggerParameterHints",
+        "key": "ctrl+shift+space"
+    },
+    {
+        "command": "-workbench.action.compareEditor.previousChange",
+        "key": "shift+alt+f5"
+    },
+    {
+        "command": "-workbench.action.previousEditor",
+        "key": "ctrl+pageup"
+    },
+    {
+        "command": "-workbench.action.selectTheme",
+        "key": "ctrl+k ctrl+t"
+    },
+    {
+        "command": "-editor.action.previewDeclaration",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.showHover",
+        "key": "ctrl+k ctrl+i"
+    },
+    {
+        "command": "-editor.action.formatDocument",
+        "key": "shift+alt+f"
+    },
+    {
+        "command": "-editor.action.rename",
+        "key": "f2"
+    },
+    {
+        "command": "-editor.action.startFindReplaceAction",
+        "key": "ctrl+h"
+    },
+    {
+        "command": "-workbench.action.replaceInFiles",
+        "key": "ctrl+shift+h"
+    },
+    {
+        "command": "-workbench.action.debug.continue",
+        "key": "f5"
+    },
+    {
+        "command": "-workbench.action.tasks.reRunTask",
+        "key": ""
+    },
+    {
+        "command": "-editor.debug.action.runToCursor",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.files.saveAll",
+        "key": "ctrl+k s"
+    },
+    {
+        "command": "-editor.action.selectHighlights",
+        "key": "ctrl+shift+l"
+    },
+    {
+        "command": "-editor.action.addSelectionToNextFindMatch",
+        "key": "ctrl+d"
+    },
+    {
+        "command": "-workbench.action.showErrorsWarnings",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.quickFix",
+        "key": "ctrl+."
+    },
+    {
+        "command": "-breadcrumbs.focus",
+        "key": "ctrl+shift+;"
+    },
+    {
+        "command": "-workbench.action.tasks.configureTaskRunner",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.openGlobalSettings",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.referenceSearch.trigger",
+        "key": ""
+    },
+    {
+        "command": "-workbench.action.debug.stepInto",
+        "key": "f11"
+    },
+    {
+        "command": "-workbench.action.debug.stepOut",
+        "key": "shift+f11"
+    },
+    {
+        "command": "-workbench.action.debug.stepOver",
+        "key": "f10"
+    },
+    {
+        "command": "-editor.debug.action.toggleBreakpoint",
+        "key": "f9"
+    },
+    {
+        "command": "-java.action.showTypeHierarchy",
+        "key": ""
+    },
+    {
+        "command": "-cursorUndo",
+        "key": "ctrl+u"
+    },
+    {
+        "command": "-git.revertSelectedRanges",
+        "key": "ctrl+k ctrl+r"
+    },
+    {
+        "command": "-git.sync",
+        "key": ""
+    },
+    {
+        "command": "-editor.action.dirtydiff.previous",
+        "key": "shift+alt+f3"
+    },
+    {
+        "key": "ctrl+`",
+        "command": "-workbench.action.selectTheme"
+    },
+    {
+        "key": "enter",
+        "command": "editor.action.inlineSuggest.commit",
+        "when": "inlineSuggestionHasIndentationLessThanTabSize && inlineSuggestionVisible && !editorTabMovesFocus"
+    },
+    {
+        "key": "enter",
+        "command": "-editor.action.inlineSuggest.commit",
+        "when": "inlineSuggestionHasIndentationLessThanTabSize && inlineSuggestionVisible && !editorTabMovesFocus"
+    },
+    {
+        "key": "ctrl+alt+win+s",
+        "command": "codesnap.start"
+    },
+    {
+        "key": "tab",
+        "command": "-editor.action.inlineSuggest.commit",
+        "when": "inlineSuggestionHasIndentationLessThanTabSize && inlineSuggestionVisible && !editorTabMovesFocus && !suggestWidgetVisible"
+    },
+    {
+        "key": "enter",
+        "command": "-pythonIndent.newlineAndIndent",
+        "when": "editorTextFocus && !editorHasMultipleSelections && !neovim.mode && !suggestWidgetVisible && !vim.active && editorLangId == 'python'"
+    },
+    {
+        "key": "enter",
+        "command": "-pythonIndent.newlineAndIndent",
+        "when": "editorTextFocus && vim.active && !editorHasMultipleSelections && !suggestWidgetVisible && editorLangId == 'python' && vim.mode =~ /(Insert|Replace|SurroundInputMode)/"
+    },
+    {
+        "key": "enter",
+        "command": "-pythonIndent.newlineAndIndent",
+        "when": "editorTextFocus && !editorHasMultipleSelections && !suggestWidgetVisible && editorLangId == 'python' && neovim.mode == 'insert'"
+    },
+    {
+        "key": "enter",
+        "command": "-notebook.cell.edit",
+        "when": "notebookCellListFocused && notebookEditable && !editorHoverFocused && !inputFocus"
+    },
+    {
+        "key": "enter",
+        "command": "-notebook.cell.edit",
+        "when": "notebookCellListFocused && notebookEditable && !inputFocus"
+    }
+]
+
+*/

@@ -1,0 +1,411 @@
+action,original_linux_key,your_key,changed_by_you,vscode_command_on_your_key,vscode_source
+$Copy,ctrl+c | ctrl+insert,ctrl+c | ctrl+insert,no,,"no custom binding (VS Code default, if any)"
+$Cut,ctrl+x | shift+delete,ctrl+x | shift+delete,no,ctrl+x => editor.action.clipboardCutAction; shift+delete => editor.action.clipboardCutAction,keybindings.json
+$Delete,delete,delete,no,,"no custom binding (VS Code default, if any)"
+$Paste,ctrl+v | shift+insert,ctrl+v | shift+insert,no,ctrl+v => extension.vim_ctrl+v,keybindings.json
+$Redo,ctrl+shift+z | shift+alt+backspace,ctrl+shift+z | shift+alt+backspace,no,,"no custom binding (VS Code default, if any)"
+$SelectAll,ctrl+a,ctrl+a,no,,"no custom binding (VS Code default, if any)"
+$Undo,ctrl+z | alt+backspace,ctrl+z | alt+backspace,no,,"no custom binding (VS Code default, if any)"
+ActivateBookmarksToolWindow,alt+2,alt+2,no,,"no custom binding (VS Code default, if any)"
+ActivateCommitToolWindow,alt+0,alt+0,no,alt+0 => workbench.view.scm / workbench.actions.view.problems,keybindings.json
+ActivateDebugToolWindow,alt+5,alt+5,no,alt+5 => workbench.view.debug / workbench.action.toggleSidebarVisibility,keybindings.json
+ActivateFindToolWindow,alt+3,alt+3,no,alt+3 => workbench.view.search / workbench.action.toggleSidebarVisibility,keybindings.json
+ActivateProblemsViewToolWindow,alt+6,alt+6,no,alt+6 => workbench.actions.view.problems,keybindings.json
+ActivateProjectToolWindow,alt+1,alt+1,no,alt+1 => workbench.view.explorer / workbench.action.toggleSidebarVisibility,keybindings.json
+ActivateRunToolWindow,alt+4,alt+4,no,alt+4 => workbench.debug.action.toggleRepl,keybindings.json
+ActivateServicesToolWindow,alt+8,alt+8,no,,"no custom binding (VS Code default, if any)"
+ActivateStructureToolWindow,alt+7,alt+7,no,alt+7 => outline.focus,keybindings.json
+ActivateTerminalToolWindow,alt+f12,alt+f12 | alt+t,yes,alt+f12 => workbench.action.terminal.focus / workbench.action.terminal.toggleTerminal; alt+t => workbench.action.terminal.toggleTerminal,keybindings.json
+ActivateVersionControlToolWindow,alt+9,alt+9,no,alt+9 => workbench.view.scm / workbench.action.toggleSidebarVisibility,keybindings.json
+AutoIndentLines,ctrl+alt+i,ctrl+alt+i,no,ctrl+alt+i => editor.action.reindentselectedlines,keybindings.json
+Back,ctrl+alt+left,ctrl+alt+left,no,ctrl+alt+left => workbench.action.navigateBack,keybindings.json
+BraceOrQuoteOut,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+CallHierarchy,ctrl+alt+h,ctrl+alt+h,no,ctrl+alt+h => references-view.showCallHierarchy,keybindings.json
+ChangeSignature,ctrl+f6,ctrl+f6,no,ctrl+f6 => editor.action.codeAction,keybindings.json
+ChangeTypeSignature,ctrl+shift+f6,ctrl+shift+f6,no,,"no custom binding (VS Code default, if any)"
+ChangesView.GroupBy.Directory,ctrl+alt+p,ctrl+alt+p,no,ctrl+alt+p => editor.action.codeAction,keybindings.json
+ChangesView.GroupBy.Module,ctrl+alt+m,ctrl+alt+m,no,ctrl+alt+m => editor.action.codeAction,keybindings.json
+ChangesView.Move,shift+alt+m,shift+alt+m,no,,"no custom binding (VS Code default, if any)"
+ChangesView.Rename,f2 | shift+f6,f2 | shift+f6,no,f2 => editor.action.marker.next; shift+f6 => editor.action.rename / editor.action.changeAll / renameFile,keybindings.json
+ChangesView.Revert,ctrl+alt+z,ctrl+alt+z,no,ctrl+alt+z => git.revertSelectedRanges,keybindings.json
+ChangesView.SetDefault,ctrl+space,ctrl+space,no,,"no custom binding (VS Code default, if any)"
+ChangesView.ShowCommitOptions,ctrl+o,ctrl+o,no,ctrl+o => extension.vim_ctrl+o / editor.action.codeAction,keybindings.json
+CheckinProject,ctrl+k,ctrl+k | alt+k,yes,ctrl+k => workbench.action.focusAboveGroup; alt+k => workbench.view.scm,keybindings.json
+ChooseDebugConfiguration,shift+alt+f9,shift+alt+f9,no,shift+alt+f9 => workbench.action.debug.selectandstart / workbench.view.debug,keybindings.json
+ChooseRunConfiguration,shift+alt+f10,shift+alt+f10,no,shift+alt+f10 => workbench.action.debug.selectandstart / workbench.action.tasks.runTask,keybindings.json
+ClassNameCompletion,ctrl+alt+space,ctrl+alt+space,no,,"no custom binding (VS Code default, if any)"
+CloseActiveTab,ctrl+shift+f4,ctrl+shift+f4,no,,"no custom binding (VS Code default, if any)"
+CloseAllEditorsButActive,,shift+alt+w,yes,shift+alt+w => workbench.action.closeOtherEditors,keybindings.json
+CloseContent,ctrl+f4,ctrl+f4,no,ctrl+f4 => workbench.action.closeActiveEditor,keybindings.json
+CloseGotItTooltip,escape,escape,no,escape => workbench.action.focusActiveEditorGroup,keybindings.json
+CodeCompletion,ctrl+space,ctrl+space,no,,"no custom binding (VS Code default, if any)"
+CodeFloatingToolbar.GotoNextMenu,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+CodeFloatingToolbar.GotoPrevMenu,shift+tab,shift+tab,no,,"no custom binding (VS Code default, if any)"
+CodeInspection.OnEditor,shift+alt+i,shift+alt+i,no,,"no custom binding (VS Code default, if any)"
+CollapseAll,ctrl+numpad_subtract | ctrl+-,ctrl+numpad_subtract | ctrl+-,no,ctrl+numpad_subtract => editor.fold; ctrl+- => editor.fold,keybindings.json
+CollapseAllRegions,ctrl+shift+numpad_subtract | ctrl+shift+-,ctrl+shift+numpad_subtract | ctrl+shift+-,no,ctrl+shift+numpad_subtract => editor.foldAll; ctrl+shift+- => editor.foldAll,keybindings.json
+CollapseBlock,ctrl+shift+.,ctrl+shift+.,no,,"no custom binding (VS Code default, if any)"
+CollapseExpandableComponent,shift+enter | ctrl+numpad_subtract | ctrl+-,shift+enter | ctrl+numpad_subtract | ctrl+-,no,shift+enter => workbench.action.terminal.sendSequence / editor.action.insertLineAfter / notebook.cell.executeAndSelectBelow; ctrl+numpad_subtract => editor.fold; ctrl+- => editor.fold,keybindings.json
+CollapseRegion,ctrl+numpad_subtract | ctrl+-,ctrl+numpad_subtract | ctrl+-,no,ctrl+numpad_subtract => editor.fold; ctrl+- => editor.fold,keybindings.json
+CollapseRegionRecursively,ctrl+alt+numpad_subtract | ctrl+alt+-,ctrl+alt+numpad_subtract | ctrl+alt+-,no,ctrl+alt+numpad_subtract => editor.foldRecursively; ctrl+alt+- => editor.foldRecursively,keybindings.json
+CollapseSelection,ctrl+.,ctrl+.,no,ctrl+. => editor.toggleFold,keybindings.json
+CollapseTreeNode,numpad_subtract,numpad_subtract,no,,"no custom binding (VS Code default, if any)"
+CommentByBlockComment,ctrl+shift+/ | ctrl+shift+numpad_divide,ctrl+shift+/ | ctrl+shift+numpad_divide,no,ctrl+shift+/ => editor.action.blockComment; ctrl+shift+numpad_divide => editor.action.blockComment,keybindings.json
+CommentByLineComment,ctrl+/ | ctrl+numpad_divide,ctrl+/ | ctrl+numpad_divide,no,ctrl+/ => editor.action.commentLine; ctrl+numpad_divide => editor.action.commentLine,keybindings.json
+Compare.SameVersion,ctrl+d,ctrl+d,no,ctrl+d => extension.vim_ctrl+d / editor.action.copyLinesDownAction / editor.action.duplicateSelection / workbench.files.action.compareFileWith / compareSelected,keybindings.json
+CompareTwoFiles,ctrl+d,ctrl+d,no,ctrl+d => extension.vim_ctrl+d / editor.action.copyLinesDownAction / editor.action.duplicateSelection / workbench.files.action.compareFileWith / compareSelected,keybindings.json
+Compile,ctrl+shift+f9,ctrl+shift+f9,no,,"no custom binding (VS Code default, if any)"
+CompileDirty,ctrl+f9,ctrl+f9,no,ctrl+f9 => workbench.action.tasks.build,keybindings.json
+Console.Execute,enter,enter,no,enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+Console.Execute.Multiline,ctrl+enter,ctrl+enter,no,ctrl+enter => lineBreakInsert / notebook.cell.insertCodeCellBelow / editor.action.goToDeclaration,keybindings.json
+Console.History.Browse,ctrl+alt+e,ctrl+alt+e,no,,"no custom binding (VS Code default, if any)"
+Console.Open,ctrl+shift+f10,ctrl+shift+f10,no,ctrl+shift+f10 => workbench.action.debug.run / python.execInTerminal / java.debug.runJavaFile,keybindings.json
+ContextHelp,f1,f1,no,,"no custom binding (VS Code default, if any)"
+CopyElement,f5,f5,no,,"no custom binding (VS Code default, if any)"
+CopyPaths,ctrl+shift+c,ctrl+shift+c,no,ctrl+shift+c => copyFilePath,keybindings.json
+CopyReference,ctrl+shift+alt+c,ctrl+shift+alt+c,no,ctrl+shift+alt+c => copyRelativeFilePath,keybindings.json
+Debug,shift+f9,shift+f9 | alt+d,yes,shift+f9 => workbench.action.debug.start / workbench.action.debug.run; alt+d => workbench.action.debug.start / workbench.action.debug.continue,keybindings.json
+Diff.ApplyLeftSide,ctrl+alt+r,ctrl+alt+r,no,,"no custom binding (VS Code default, if any)"
+Diff.ApplyRightSide,ctrl+alt+a,ctrl+alt+a,no,,"no custom binding (VS Code default, if any)"
+Diff.FocusOppositePane,ctrl+shift+tab,ctrl+shift+tab,no,ctrl+shift+tab => workbench.action.compareEditor.focusOtherSide,keybindings.json
+Diff.NextChange,shift+alt+right,shift+alt+right,no,,"no custom binding (VS Code default, if any)"
+Diff.PrevChange,shift+alt+left,shift+alt+left,no,,"no custom binding (VS Code default, if any)"
+Diff.ShowDiff,ctrl+d,ctrl+d,no,ctrl+d => extension.vim_ctrl+d / editor.action.copyLinesDownAction / editor.action.duplicateSelection / workbench.files.action.compareFileWith / compareSelected,keybindings.json
+Diff.ShowSettingsPopup,ctrl+shift+d,ctrl+shift+d,no,,"no custom binding (VS Code default, if any)"
+DirDiffMenu.SynchronizeDiff,enter,enter,no,enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+DirDiffMenu.SynchronizeDiff.All,ctrl+enter,ctrl+enter,no,ctrl+enter => lineBreakInsert / notebook.cell.insertCodeCellBelow / editor.action.goToDeclaration,keybindings.json
+DumpLookupElementWeights,ctrl+shift+alt+w,ctrl+shift+alt+w,no,,"no custom binding (VS Code default, if any)"
+DuplicatesForm.SendToLeft,ctrl+1,ctrl+1,no,,"no custom binding (VS Code default, if any)"
+DuplicatesForm.SendToRight,ctrl+2,ctrl+2,no,,"no custom binding (VS Code default, if any)"
+EditBreakpoint,ctrl+shift+f8,ctrl+shift+f8,no,ctrl+shift+f8 => workbench.debug.action.focusBreakpointsView,keybindings.json
+EditSource,f4,f4,no,f4 => editor.action.goToDeclaration / git.openFile / explorer.openAndPassFocus,keybindings.json
+EditSourceInNewWindow,shift+f4,shift+f4,no,shift+f4 => workbench.action.copyEditorToNewWindow,keybindings.json
+EditorAddCaretPerSelectedLine,shift+alt+g,shift+alt+g,no,shift+alt+g => editor.action.insertCursorAtEndOfEachLineSelected,keybindings.json
+EditorBackSpace,backspace | shift+backspace,backspace | shift+backspace,no,,"no custom binding (VS Code default, if any)"
+EditorChooseLookupItem,enter,enter,no,enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+EditorChooseLookupItemDot,ctrl+.,ctrl+.,no,ctrl+. => editor.toggleFold,keybindings.json
+EditorChooseLookupItemReplace,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+EditorCodeBlockEnd,ctrl+],ctrl+],no,,"no custom binding (VS Code default, if any)"
+EditorCodeBlockEndWithSelection,ctrl+shift+],ctrl+shift+],no,,"no custom binding (VS Code default, if any)"
+EditorCodeBlockStart,ctrl+[,ctrl+[,no,,"no custom binding (VS Code default, if any)"
+EditorCodeBlockStartWithSelection,ctrl+shift+[,ctrl+shift+[,no,,"no custom binding (VS Code default, if any)"
+EditorCompleteStatement,ctrl+shift+enter,ctrl+shift+enter,no,ctrl+shift+enter => runCommands / acceptSelectedSuggestion / editor.action.insertLineAfter / notebook.cell.insertCodeCellAbove,keybindings.json
+EditorContextInfo,alt+q,,yes,,"no custom binding (VS Code default, if any)"
+EditorDecreaseFontSizeGlobal,"shift+alt+,","shift+alt+,",no,"shift+alt+, => editor.action.fontZoomOut",keybindings.json
+EditorDeleteLine,ctrl+y,ctrl+y,no,ctrl+y => editor.action.deleteLines,keybindings.json
+EditorDeleteToWordEnd,ctrl+delete,ctrl+delete,no,ctrl+delete => deleteWordRight / deleteWordPartRight,keybindings.json
+EditorDeleteToWordStart,ctrl+backspace,ctrl+backspace,no,ctrl+backspace => deleteWordLeft / deleteWordPartLeft,keybindings.json
+EditorDown,down,down,no,,"no custom binding (VS Code default, if any)"
+EditorDownWithSelection,shift+down,shift+down,no,,"no custom binding (VS Code default, if any)"
+EditorDuplicate,ctrl+d,ctrl+d,no,ctrl+d => extension.vim_ctrl+d / editor.action.copyLinesDownAction / editor.action.duplicateSelection / workbench.files.action.compareFileWith / compareSelected,keybindings.json
+EditorEnter,enter,enter,no,enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+EditorEscape,escape,escape,no,escape => workbench.action.focusActiveEditorGroup,keybindings.json
+EditorFocusGutter,shift+alt+6 f,shift+alt+6 f,no,,"no custom binding (VS Code default, if any)"
+EditorIncreaseFontSizeGlobal,shift+alt+.,shift+alt+.,no,shift+alt+. => editor.action.fontZoomIn,keybindings.json
+EditorIndentSelection,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+EditorJoinLines,ctrl+shift+j,ctrl+shift+j,no,ctrl+shift+j => editor.action.joinLines,keybindings.json
+EditorLeft,left,left,no,,"no custom binding (VS Code default, if any)"
+EditorLeftWithSelection,shift+left,shift+left,no,,"no custom binding (VS Code default, if any)"
+EditorLineEnd,end,end,no,,"no custom binding (VS Code default, if any)"
+EditorLineEndWithSelection,shift+end,shift+end,no,,"no custom binding (VS Code default, if any)"
+EditorLineStart,home,home,no,,"no custom binding (VS Code default, if any)"
+EditorLineStartWithSelection,shift+home,shift+home,no,,"no custom binding (VS Code default, if any)"
+EditorLookupDown,ctrl+down,ctrl+down,no,,"no custom binding (VS Code default, if any)"
+EditorLookupUp,ctrl+up,ctrl+up,no,,"no custom binding (VS Code default, if any)"
+EditorMatchBrace,ctrl+shift+m,ctrl+shift+m,no,ctrl+shift+m => editor.action.jumpToBracket,keybindings.json
+EditorMoveToPageBottom,ctrl+pagedown,ctrl+pagedown,no,,"no custom binding (VS Code default, if any)"
+EditorMoveToPageBottomWithSelection,ctrl+shift+pagedown,ctrl+shift+pagedown,no,,"no custom binding (VS Code default, if any)"
+EditorMoveToPageTop,ctrl+pageup,ctrl+pageup,no,,"no custom binding (VS Code default, if any)"
+EditorMoveToPageTopWithSelection,ctrl+shift+pageup,ctrl+shift+pageup,no,,"no custom binding (VS Code default, if any)"
+EditorNextWord,ctrl+right,ctrl+right,no,ctrl+right => cursorWordRight / cursorWordPartRight,keybindings.json
+EditorNextWordWithSelection,ctrl+shift+right,ctrl+shift+right,no,ctrl+shift+right => cursorWordRightSelect / cursorWordPartRightSelect,keybindings.json
+EditorPageDown,pagedown,pagedown,no,,"no custom binding (VS Code default, if any)"
+EditorPageDownWithSelection,shift+pagedown,shift+pagedown,no,,"no custom binding (VS Code default, if any)"
+EditorPageUp,pageup,pageup,no,,"no custom binding (VS Code default, if any)"
+EditorPageUpWithSelection,shift+pageup,shift+pageup,no,,"no custom binding (VS Code default, if any)"
+EditorPasteSimple,ctrl+shift+alt+v,ctrl+shift+alt+v,no,ctrl+shift+alt+v => editor.action.pasteAsText,keybindings.json
+EditorPreviousWord,ctrl+left,ctrl+left,no,ctrl+left => cursorWordLeft / cursorWordPartStartLeft,keybindings.json
+EditorPreviousWordWithSelection,ctrl+shift+left,ctrl+shift+left,no,ctrl+shift+left => cursorWordLeftSelect / cursorWordPartStartLeftSelect,keybindings.json
+EditorRight,right,right,no,,"no custom binding (VS Code default, if any)"
+EditorRightWithSelection,shift+right,shift+right,no,,"no custom binding (VS Code default, if any)"
+EditorScrollDown,ctrl+down,ctrl+down,no,,"no custom binding (VS Code default, if any)"
+EditorScrollToCenter,ctrl+m,ctrl+m,no,,"no custom binding (VS Code default, if any)"
+EditorScrollUp,ctrl+up,ctrl+up,no,,"no custom binding (VS Code default, if any)"
+EditorSelectWord,ctrl+w,ctrl+w,no,ctrl+w => editor.action.smartSelect.grow,keybindings.json
+EditorShowGutterIconTooltip,shift+alt+6 t,shift+alt+6 t,no,,"no custom binding (VS Code default, if any)"
+EditorSplitLine,ctrl+enter,ctrl+enter,no,ctrl+enter => lineBreakInsert / notebook.cell.insertCodeCellBelow / editor.action.goToDeclaration,keybindings.json
+EditorStartNewLine,shift+enter,shift+enter,no,shift+enter => workbench.action.terminal.sendSequence / editor.action.insertLineAfter / notebook.cell.executeAndSelectBelow,keybindings.json
+EditorStartNewLineBefore,ctrl+alt+enter,ctrl+alt+enter,no,ctrl+alt+enter => editor.action.insertLineBefore / notebook.cell.execute / notebook.cell.quitEdit,keybindings.json
+EditorTab,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+EditorTextEnd,ctrl+end,ctrl+end,no,ctrl+end => cursorBottom / notebook.focusBottom,keybindings.json
+EditorTextEndWithSelection,ctrl+shift+end,ctrl+shift+end,no,,"no custom binding (VS Code default, if any)"
+EditorTextStart,ctrl+home,ctrl+home,no,ctrl+home => cursorTop / notebook.focusTop,keybindings.json
+EditorTextStartWithSelection,ctrl+shift+home,ctrl+shift+home,no,,"no custom binding (VS Code default, if any)"
+EditorToggleCase,ctrl+shift+u,ctrl+shift+u,no,,"no custom binding (VS Code default, if any)"
+EditorToggleColumnMode,shift+alt+insert,shift+alt+insert,no,shift+alt+insert => editor.action.toggleColumnSelection,keybindings.json
+EditorToggleInsertState,insert,insert,no,,"no custom binding (VS Code default, if any)"
+EditorUnSelectWord,ctrl+shift+w,ctrl+shift+w,no,ctrl+shift+w => editor.action.smartSelect.shrink,keybindings.json
+EditorUnindentSelection,shift+tab,shift+tab,no,,"no custom binding (VS Code default, if any)"
+EditorUp,up,up,no,,"no custom binding (VS Code default, if any)"
+EditorUpWithSelection,shift+up,shift+up,no,,"no custom binding (VS Code default, if any)"
+EvaluateExpression,alt+f8,alt+f8,no,alt+f8 => workbench.debug.action.toggleRepl / editor.debug.action.selectionToRepl,keybindings.json
+ExpandAll,ctrl+numpad_add | ctrl+=,ctrl+numpad_add | ctrl+=,no,ctrl+numpad_add => editor.unfold; ctrl+= => editor.unfold,keybindings.json
+ExpandAllRegions,ctrl+shift+numpad_add | ctrl+shift+=,ctrl+shift+numpad_add | ctrl+shift+=,no,ctrl+shift+numpad_add => editor.unfoldAll; ctrl+shift+= => editor.unfoldAll,keybindings.json
+ExpandAllToLevel1,ctrl+shift+numpad_multiply 1 | ctrl+shift+numpad_multiply numpad1,ctrl+shift+numpad_multiply 1 | ctrl+shift+numpad_multiply numpad1,no,,"no custom binding (VS Code default, if any)"
+ExpandAllToLevel2,ctrl+shift+numpad_multiply 2 | ctrl+shift+numpad_multiply numpad2,ctrl+shift+numpad_multiply 2 | ctrl+shift+numpad_multiply numpad2,no,,"no custom binding (VS Code default, if any)"
+ExpandAllToLevel3,ctrl+shift+numpad_multiply 3 | ctrl+shift+numpad_multiply numpad3,ctrl+shift+numpad_multiply 3 | ctrl+shift+numpad_multiply numpad3,no,,"no custom binding (VS Code default, if any)"
+ExpandAllToLevel4,ctrl+shift+numpad_multiply 4 | ctrl+shift+numpad_multiply numpad4,ctrl+shift+numpad_multiply 4 | ctrl+shift+numpad_multiply numpad4,no,,"no custom binding (VS Code default, if any)"
+ExpandAllToLevel5,ctrl+shift+numpad_multiply 5 | ctrl+shift+numpad_multiply numpad5,ctrl+shift+numpad_multiply 5 | ctrl+shift+numpad_multiply numpad5,no,,"no custom binding (VS Code default, if any)"
+ExpandExpandableComponent,shift+enter | ctrl+numpad_add | ctrl+=,shift+enter | ctrl+numpad_add | ctrl+=,no,shift+enter => workbench.action.terminal.sendSequence / editor.action.insertLineAfter / notebook.cell.executeAndSelectBelow; ctrl+numpad_add => editor.unfold; ctrl+= => editor.unfold,keybindings.json
+ExpandLiveTemplateByTab,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+ExpandRegion,ctrl+numpad_add | ctrl+=,ctrl+numpad_add | ctrl+=,no,ctrl+numpad_add => editor.unfold; ctrl+= => editor.unfold,keybindings.json
+ExpandRegionRecursively,ctrl+alt+numpad_add | ctrl+alt+=,ctrl+alt+numpad_add | ctrl+alt+=,no,ctrl+alt+numpad_add => editor.unfoldRecursively; ctrl+alt+= => editor.unfoldRecursively,keybindings.json
+ExpandToLevel1,ctrl+numpad_multiply 1 | ctrl+numpad_multiply numpad1,ctrl+numpad_multiply 1 | ctrl+numpad_multiply numpad1,no,,"no custom binding (VS Code default, if any)"
+ExpandToLevel2,ctrl+numpad_multiply 2 | ctrl+numpad_multiply numpad2,ctrl+numpad_multiply 2 | ctrl+numpad_multiply numpad2,no,,"no custom binding (VS Code default, if any)"
+ExpandToLevel3,ctrl+numpad_multiply 3 | ctrl+numpad_multiply numpad3,ctrl+numpad_multiply 3 | ctrl+numpad_multiply numpad3,no,,"no custom binding (VS Code default, if any)"
+ExpandToLevel4,ctrl+numpad_multiply 4 | ctrl+numpad_multiply numpad4,ctrl+numpad_multiply 4 | ctrl+numpad_multiply numpad4,no,,"no custom binding (VS Code default, if any)"
+ExpandToLevel5,ctrl+numpad_multiply 5 | ctrl+numpad_multiply numpad5,ctrl+numpad_multiply 5 | ctrl+numpad_multiply numpad5,no,,"no custom binding (VS Code default, if any)"
+ExpandTreeNode,numpad_add,numpad_add,no,,"no custom binding (VS Code default, if any)"
+ExportToTextFile,alt+o,alt+o,no,alt+o => workbench.action.gotoSymbol,keybindings.json
+ExpressionTypeInfo,ctrl+shift+p,ctrl+shift+p,no,,"no custom binding (VS Code default, if any)"
+ExternalJavaDoc,shift+f1,shift+f1,no,,"no custom binding (VS Code default, if any)"
+ExtractMethod,ctrl+alt+m,ctrl+alt+m,no,ctrl+alt+m => editor.action.codeAction,keybindings.json
+FileChooser.GoToParent,backspace,backspace,no,,"no custom binding (VS Code default, if any)"
+FileChooser.GoToRoot,ctrl+/,ctrl+/,no,ctrl+/ => editor.action.commentLine,keybindings.json
+FileChooser.GotoDesktop,ctrl+d,ctrl+d,no,ctrl+d => extension.vim_ctrl+d / editor.action.copyLinesDownAction / editor.action.duplicateSelection / workbench.files.action.compareFileWith / compareSelected,keybindings.json
+FileChooser.GotoHome,ctrl+1,ctrl+1,no,,"no custom binding (VS Code default, if any)"
+FileChooser.GotoModule,ctrl+3,ctrl+3,no,,"no custom binding (VS Code default, if any)"
+FileChooser.GotoProject,ctrl+2,ctrl+2,no,,"no custom binding (VS Code default, if any)"
+FileChooser.NewFolder,alt+insert | ctrl+n,ctrl+n | alt+i,yes,ctrl+n => workbench.action.showAllSymbols; alt+i => editor.action.sourceAction / explorer.newFile,keybindings.json
+FileChooser.TogglePathBar,ctrl+p,ctrl+p,no,ctrl+p => editor.action.triggerParameterHints,keybindings.json
+FileStructurePopup,ctrl+f12,ctrl+f12 | alt+o,yes,ctrl+f12 => workbench.action.gotoSymbol; alt+o => workbench.action.gotoSymbol,keybindings.json
+Find,ctrl+f | alt+f3,ctrl+f | alt+f3,no,alt+f3 => actions.find,keybindings.json
+FindInPath,ctrl+shift+f,ctrl+shift+f,no,ctrl+shift+f => workbench.action.findInFiles / filesExplorer.findInFolder,keybindings.json
+FindNext,f3 | ctrl+l,f3 | ctrl+l,no,f3 => editor.action.nextMatchFindAction; ctrl+l => editor.action.nextMatchFindAction / workbench.action.focusRightGroup,keybindings.json
+FindPrevWordAtCaret,ctrl+shift+f3,ctrl+shift+f3,no,ctrl+shift+f3 => editor.action.previousSelectionMatchFindAction,keybindings.json
+FindPrevious,shift+f3 | ctrl+shift+l,shift+f3 | ctrl+shift+l,no,shift+f3 => editor.action.previousMatchFindAction; ctrl+shift+l => editor.action.previousMatchFindAction,keybindings.json
+FindUsages,alt+f7,alt+f7,no,alt+f7 => references-view.findReferences,keybindings.json
+FindUsagesInFile,ctrl+f7,ctrl+f7,no,,"no custom binding (VS Code default, if any)"
+FindWordAtCaret,ctrl+f3,ctrl+f3,no,ctrl+f3 => editor.action.nextSelectionMatchFindAction,keybindings.json
+FocusEditor,escape,escape,no,escape => workbench.action.focusActiveEditorGroup,keybindings.json
+ForceRefresh,ctrl+shift+f5,ctrl+shift+f5,no,,"no custom binding (VS Code default, if any)"
+ForceRunToCursor,ctrl+alt+9,ctrl+alt+9,no,,"no custom binding (VS Code default, if any)"
+ForceStepInto,shift+alt+f7,shift+alt+f7,no,,"no custom binding (VS Code default, if any)"
+ForceStepOver,shift+alt+f8,shift+alt+f8,no,,"no custom binding (VS Code default, if any)"
+Forward,ctrl+alt+right,ctrl+alt+right,no,ctrl+alt+right => workbench.action.navigateForward,keybindings.json
+FullyExpandTreeNode,numpad_multiply,numpad_multiply,no,,"no custom binding (VS Code default, if any)"
+Generate,alt+insert,alt+i,yes,alt+i => editor.action.sourceAction / explorer.newFile,keybindings.json
+Git.CreateNewBranch,ctrl+alt+n,ctrl+alt+n,no,,"no custom binding (VS Code default, if any)"
+Git.New.Branch.In.Log,ctrl+alt+n,ctrl+alt+n,no,,"no custom binding (VS Code default, if any)"
+Git.Rename.Local.Branch,f2 | shift+f6,f2 | shift+f6,no,f2 => editor.action.marker.next; shift+f6 => editor.action.rename / editor.action.changeAll / renameFile,keybindings.json
+Git.Reword.Commit,f2 | shift+f6,f2 | shift+f6,no,f2 => editor.action.marker.next; shift+f6 => editor.action.rename / editor.action.changeAll / renameFile,keybindings.json
+GotoAction,ctrl+shift+a,ctrl+shift+a | alt+p,yes,ctrl+shift+a => workbench.action.showCommands; alt+p => workbench.action.showCommands,keybindings.json
+GotoBookmark0,ctrl+0,ctrl+0,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark1,ctrl+1,ctrl+1,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark2,ctrl+2,ctrl+2,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark3,ctrl+3,ctrl+3,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark4,ctrl+4,ctrl+4,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark5,ctrl+5,ctrl+5,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark6,ctrl+6,ctrl+6,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark7,ctrl+7,ctrl+7,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark8,ctrl+8,ctrl+8,no,,"no custom binding (VS Code default, if any)"
+GotoBookmark9,ctrl+9,ctrl+9,no,,"no custom binding (VS Code default, if any)"
+GotoClass,ctrl+n,ctrl+n | alt+c,yes,ctrl+n => workbench.action.showAllSymbols; alt+c => workbench.action.showAllSymbols,keybindings.json
+GotoCustomRegion,ctrl+alt+.,ctrl+alt+.,no,,"no custom binding (VS Code default, if any)"
+GotoDeclaration,ctrl+b,ctrl+b,no,ctrl+b => editor.action.goToDeclaration,keybindings.json
+GotoFile,ctrl+shift+n,ctrl+shift+n | alt+f,yes,ctrl+shift+n => workbench.action.quickOpen; alt+f => workbench.action.quickOpen,keybindings.json
+GotoImplementation,ctrl+alt+b,ctrl+alt+b,no,ctrl+alt+b => editor.action.goToImplementation,keybindings.json
+GotoLine,ctrl+g,ctrl+g,no,ctrl+g => workbench.action.gotoLine,keybindings.json
+GotoNextError,f2,f2,no,f2 => editor.action.marker.next,keybindings.json
+GotoPreviousError,shift+f2,shift+f2,no,shift+f2 => editor.action.marker.prev,keybindings.json
+GotoRelated,ctrl+alt+home,ctrl+alt+home,no,,"no custom binding (VS Code default, if any)"
+GotoSuperMethod,ctrl+u,ctrl+u,no,ctrl+u => extension.vim_ctrl+u / java.action.navigateToSuperImplementation / dart.goToSuper,keybindings.json
+GotoSymbol,ctrl+shift+alt+n,ctrl+shift+alt+n | alt+s,yes,ctrl+shift+alt+n => workbench.action.showAllSymbols / workbench.action.gotoSymbol; alt+s => workbench.action.showAllSymbols,keybindings.json
+GotoTest,ctrl+shift+t,ctrl+shift+t,no,ctrl+shift+t => testing.goToRelatedTest / java.test.goToTest,keybindings.json
+GotoTypeDeclaration,ctrl+shift+b,ctrl+shift+b,no,ctrl+shift+b => editor.action.goToTypeDefinition,keybindings.json
+HideActiveWindow,shift+escape,shift+escape,no,shift+escape => workbench.action.toggleSidebarVisibility / workbench.action.toggleAuxiliaryBar / workbench.action.togglePanel,keybindings.json
+HideAllWindows,ctrl+shift+f12,ctrl+shift+f12 | alt+z,yes,ctrl+shift+f12 => runCommands; alt+z => runCommands,keybindings.json
+HighlightUsagesInFile,ctrl+shift+f7,ctrl+shift+f7,no,ctrl+shift+f7 => editor.action.wordHighlight.trigger,keybindings.json
+HippieBackwardCompletion,shift+alt+/,shift+alt+/,no,,"no custom binding (VS Code default, if any)"
+HippieCompletion,alt+/,alt+/,no,,"no custom binding (VS Code default, if any)"
+Images.EditExternally,ctrl+alt+4,ctrl+alt+4,no,,"no custom binding (VS Code default, if any)"
+ImplementMethods,ctrl+i,ctrl+i,no,ctrl+i => extension.vim_ctrl+i / editor.action.codeAction,keybindings.json
+Inline,ctrl+alt+n,ctrl+alt+n,no,ctrl+alt+n => editor.action.codeAction (refactor.inline),keybindings.json
+InsertLiveTemplate,ctrl+j,ctrl+j,no,ctrl+j => editor.action.insertSnippet / workbench.action.focusBelowGroup,keybindings.json
+IntroduceConstant,ctrl+alt+c,ctrl+alt+c,no,ctrl+alt+c => editor.action.codeAction,keybindings.json
+IntroduceField,ctrl+alt+f,ctrl+alt+f,no,ctrl+alt+f => editor.action.codeAction,keybindings.json
+IntroduceParameter,ctrl+alt+p,ctrl+alt+p,no,ctrl+alt+p => editor.action.codeAction,keybindings.json
+IntroduceVariable,ctrl+alt+v,ctrl+alt+v,no,ctrl+alt+v => editor.action.codeAction,keybindings.json
+JumpToLastChange,ctrl+shift+backspace,ctrl+shift+backspace,no,ctrl+shift+backspace => workbench.action.navigateToLastEditLocation,keybindings.json
+JumpToLastWindow,f12,f12,no,,"no custom binding (VS Code default, if any)"
+MainMenuButton.ShowMenu,alt+\,alt+\,no,,"no custom binding (VS Code default, if any)"
+MaximizeToolWindow,ctrl+shift+',ctrl+shift+',no,ctrl+shift+' => workbench.action.toggleMaximizedPanel,keybindings.json
+MethodDown,alt+down,alt+down,no,alt+down => vim.remap,keybindings.json
+MethodHierarchy,ctrl+shift+h,ctrl+shift+h,no,,"no custom binding (VS Code default, if any)"
+MethodOverloadSwitchDown,ctrl+down,ctrl+down,no,,"no custom binding (VS Code default, if any)"
+MethodOverloadSwitchUp,ctrl+up,ctrl+up,no,,"no custom binding (VS Code default, if any)"
+MethodUp,alt+up,alt+up,no,alt+up => vim.remap,keybindings.json
+Move,f6,f6,no,f6 => editor.action.codeAction,keybindings.json
+MoveEditorToOppositeTabGroup,,alt+n,yes,alt+n => workbench.action.moveEditorToNextGroup / workbench.action.moveEditorToPreviousGroup,keybindings.json
+MoveElementLeft,ctrl+shift+alt+left,ctrl+shift+alt+left,no,,"no custom binding (VS Code default, if any)"
+MoveElementRight,ctrl+shift+alt+right,ctrl+shift+alt+right,no,,"no custom binding (VS Code default, if any)"
+MoveLineDown,shift+alt+down,shift+alt+down,no,shift+alt+down => editor.action.moveLinesDownAction / notebook.cell.copyDown,keybindings.json
+MoveLineUp,shift+alt+up,shift+alt+up,no,shift+alt+up => editor.action.moveLinesUpAction,keybindings.json
+MoveStatementDown,ctrl+shift+down,ctrl+shift+down,no,ctrl+shift+down => editor.action.moveLinesDownAction,keybindings.json
+MoveStatementUp,ctrl+shift+up,ctrl+shift+up,no,ctrl+shift+up => editor.action.moveLinesUpAction,keybindings.json
+NewElement,alt+insert,alt+i,yes,alt+i => editor.action.sourceAction / explorer.newFile,keybindings.json
+NewElementSamePlace,ctrl+alt+insert,ctrl+alt+insert,no,,"no custom binding (VS Code default, if any)"
+NewScratchFile,ctrl+shift+alt+insert,ctrl+shift+alt+insert,no,,"no custom binding (VS Code default, if any)"
+NextDiff,f7,f7,no,f7 => workbench.action.debug.stepInto / workbench.action.compareEditor.nextChange / merge-conflict.next,keybindings.json
+NextEditorTab,shift+alt+right,shift+alt+right,no,,"no custom binding (VS Code default, if any)"
+NextOccurence,ctrl+alt+down,ctrl+alt+down,no,ctrl+alt+down => search.action.focusNextSearchResult,keybindings.json
+NextParameter,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+NextProjectWindow,ctrl+alt+],ctrl+alt+],no,,"no custom binding (VS Code default, if any)"
+NextTab,alt+right,alt+right,no,alt+right => workbench.action.nextEditor / workbench.action.terminal.focusNext,keybindings.json
+NextTemplateVariable,tab | enter,tab | enter,no,tab => acceptAlternativeSelectedSuggestion; enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+OpenInRightSplit,shift+enter,shift+enter,no,shift+enter => workbench.action.terminal.sendSequence / editor.action.insertLineAfter / notebook.cell.executeAndSelectBelow,keybindings.json
+OptimizeImports,ctrl+alt+o,ctrl+alt+o,no,ctrl+alt+o => editor.action.organizeImports,keybindings.json
+OverrideMethods,ctrl+o,ctrl+o,no,ctrl+o => extension.vim_ctrl+o / editor.action.codeAction,keybindings.json
+ParameterInfo,ctrl+p,ctrl+p,no,ctrl+p => editor.action.triggerParameterHints,keybindings.json
+PasteMultiple,ctrl+shift+v | ctrl+shift+insert,ctrl+shift+v | ctrl+shift+insert,no,,"no custom binding (VS Code default, if any)"
+PopupHector,ctrl+shift+alt+h,ctrl+shift+alt+h,no,,"no custom binding (VS Code default, if any)"
+PrevParameter,shift+tab,shift+tab,no,,"no custom binding (VS Code default, if any)"
+PreviousDiff,shift+f7,shift+f7,no,shift+f7 => editor.debug.action.stepIntoTargets / workbench.action.compareEditor.previousChange / merge-conflict.previous,keybindings.json
+PreviousEditorTab,shift+alt+left,shift+alt+left,no,,"no custom binding (VS Code default, if any)"
+PreviousOccurence,ctrl+alt+up,ctrl+alt+up,no,ctrl+alt+up => search.action.focusPreviousSearchResult,keybindings.json
+PreviousProjectWindow,ctrl+alt+[,ctrl+alt+[,no,,"no custom binding (VS Code default, if any)"
+PreviousTab,alt+left,alt+left,no,alt+left => workbench.action.previousEditor / workbench.action.terminal.focusPrevious,keybindings.json
+PreviousTemplateVariable,shift+tab,shift+tab,no,,"no custom binding (VS Code default, if any)"
+QuickActionPopup,ctrl+alt+enter,ctrl+alt+enter,no,ctrl+alt+enter => editor.action.insertLineBefore / notebook.cell.execute / notebook.cell.quitEdit,keybindings.json
+QuickChangeScheme,ctrl+`,ctrl+`,no,,"no custom binding (VS Code default, if any)"
+QuickEvaluateExpression,ctrl+alt+8,ctrl+alt+8,no,ctrl+alt+8 => editor.debug.action.selectionToRepl,keybindings.json
+QuickImplementations,ctrl+shift+i,ctrl+shift+i,no,ctrl+shift+i => editor.action.previewDeclaration,keybindings.json
+QuickJavaDoc,ctrl+q,ctrl+q,no,ctrl+q => editor.action.showHover,keybindings.json
+RecentFiles,ctrl+e,ctrl+e | alt+e,yes,ctrl+e => workbench.action.openPreviousEditorFromHistory; alt+e => workbench.action.openPreviousEditorFromHistory,keybindings.json
+RecentLocations,ctrl+shift+e,ctrl+shift+e | alt+l,yes,ctrl+shift+e => workbench.action.navigateToLastEditLocation / workbench.action.quickOpenNavigatePreviousInRecentFilesPicker; alt+l => workbench.action.navigateToLastEditLocation,keybindings.json
+ReformatCode,ctrl+alt+l,ctrl+alt+l,no,ctrl+alt+l => notebook.formatCell / editor.action.formatDocument / editor.action.formatDocument.none / editor.action.formatSelection / notebook.format,keybindings.json
+Refresh,ctrl+f5,ctrl+f5,no,ctrl+f5 => workbench.action.debug.restart,keybindings.json
+RenameElement,shift+f6,shift+f6 | alt+r,yes,shift+f6 => editor.action.rename / editor.action.changeAll / renameFile; alt+r => editor.action.rename / renameFile,keybindings.json
+ReopenClosedTab,,alt+u,yes,alt+u => workbench.action.reopenClosedEditor,keybindings.json
+Replace,ctrl+r,ctrl+r,no,ctrl+r => extension.vim_ctrl+r / editor.action.startFindReplaceAction,keybindings.json
+ReplaceInPath,ctrl+shift+r,ctrl+shift+r,no,ctrl+shift+r => workbench.action.replaceInFiles,keybindings.json
+Rerun,ctrl+f5,ctrl+f5,no,ctrl+f5 => workbench.action.debug.restart,keybindings.json
+RerunTests,shift+alt+r,shift+alt+r,no,,"no custom binding (VS Code default, if any)"
+ResetIdeScaleAction,ctrl+shift+alt+0,ctrl+shift+alt+0,no,,"no custom binding (VS Code default, if any)"
+ResizeToolWindowDown,ctrl+shift+alt+down,ctrl+shift+alt+down,no,ctrl+shift+alt+down => workbench.action.editor.nextChange,keybindings.json
+ResizeToolWindowLeft,ctrl+shift+alt+left,ctrl+shift+alt+left,no,,"no custom binding (VS Code default, if any)"
+ResizeToolWindowRight,ctrl+shift+alt+right,ctrl+shift+alt+right,no,,"no custom binding (VS Code default, if any)"
+ResizeToolWindowUp,ctrl+shift+alt+up,ctrl+shift+alt+up,no,ctrl+shift+alt+up => workbench.action.editor.previousChange,keybindings.json
+RestoreDefaultLayout,shift+f12,shift+f12,no,shift+f12 => workbench.action.resetViewLocations,keybindings.json
+Resume,f9,f9,no,f9 => workbench.action.debug.continue,keybindings.json
+Run,shift+f10,shift+f10 | alt+x,yes,shift+f10 => workbench.action.debug.run / workbench.action.tasks.reRunTask / go.test.previous; alt+x => workbench.action.debug.run,keybindings.json
+RunClass,ctrl+shift+f10,ctrl+shift+f10 | shift+alt+x,yes,ctrl+shift+f10 => workbench.action.debug.run / python.execInTerminal / java.debug.runJavaFile; shift+alt+x => workbench.action.debug.run / python.execInTerminal / java.debug.runJavaFile,keybindings.json
+RunInspection,ctrl+shift+alt+i,ctrl+shift+alt+i,no,,"no custom binding (VS Code default, if any)"
+RunToCursor,shift+alt+9,shift+alt+9,no,shift+alt+9 => editor.debug.action.runToCursor,keybindings.json
+SafeDelete,alt+delete,alt+delete,no,,"no custom binding (VS Code default, if any)"
+SaveAll,ctrl+s,ctrl+s,no,ctrl+s => workbench.action.files.saveAll,keybindings.json
+SearchEverywhere.CompleteCommand,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+SearchEverywhere.NavigateToNextGroup,pagedown | ctrl+down,pagedown | ctrl+down,no,,"no custom binding (VS Code default, if any)"
+SearchEverywhere.NavigateToPrevGroup,pageup | ctrl+up,pageup | ctrl+up,no,,"no custom binding (VS Code default, if any)"
+SearchEverywhere.NextTab,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+SearchEverywhere.PrevTab,shift+tab,shift+tab,no,,"no custom binding (VS Code default, if any)"
+SearchEverywhere.SelectItem,enter,enter,no,enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+SelectAllOccurrences,ctrl+shift+alt+j,ctrl+shift+alt+j,no,ctrl+shift+alt+j => editor.action.selectHighlights,keybindings.json
+SelectIn,alt+f1,alt+f1,no,alt+f1 => workbench.files.action.showActiveFileInExplorer,keybindings.json
+SelectNextOccurrence,alt+j,alt+j,no,alt+j => editor.action.addSelectionToNextFindMatch,keybindings.json
+SelectVirtualTemplateElement,shift+alt+o,shift+alt+o,no,,"no custom binding (VS Code default, if any)"
+SendEOF,ctrl+d,ctrl+d,no,ctrl+d => extension.vim_ctrl+d / editor.action.copyLinesDownAction / editor.action.duplicateSelection / workbench.files.action.compareFileWith / compareSelected,keybindings.json
+ServiceView.GroupByContributor,ctrl+alt+t,ctrl+alt+t,no,ctrl+alt+t => editor.action.surroundWithSnippet,keybindings.json
+ServiceView.ShowServices,ctrl+shift+t,ctrl+shift+t,no,ctrl+shift+t => testing.goToRelatedTest / java.test.goToTest,keybindings.json
+ShelveChanges.UnshelveWithDialog,ctrl+shift+u,ctrl+shift+u,no,,"no custom binding (VS Code default, if any)"
+ShelvedChanges.Rename,f2 | shift+f6,f2 | shift+f6,no,f2 => editor.action.marker.next; shift+f6 => editor.action.rename / editor.action.changeAll / renameFile,keybindings.json
+ShowBookmarks,shift+f11,shift+f11,no,,"no custom binding (VS Code default, if any)"
+ShowContent,alt+down,alt+down,no,alt+down => vim.remap,keybindings.json
+ShowErrorDescription,ctrl+f1,ctrl+f1,no,ctrl+f1 => editor.action.showHover,keybindings.json
+ShowExecutionPoint,alt+f10,alt+f10,no,alt+f10 => workbench.action.debug.callStackTop,keybindings.json
+ShowFilePath,ctrl+shift+alt+2,ctrl+shift+alt+2,no,,"no custom binding (VS Code default, if any)"
+ShowFilterPopup,ctrl+alt+f,ctrl+alt+f,no,ctrl+alt+f => editor.action.codeAction,keybindings.json
+ShowIntentionActions,alt+enter,alt+enter | alt+a,yes,alt+enter => editor.action.quickFix / notebook.cell.executeAndInsertBelow; alt+a => editor.action.quickFix,keybindings.json
+ShowNavBar,alt+home,alt+home,no,alt+home => breadcrumbs.focusAndSelect,keybindings.json
+ShowPopupMenu,context_menu,context_menu,no,,"no custom binding (VS Code default, if any)"
+ShowProjectStructureSettings,ctrl+shift+alt+s,ctrl+shift+alt+s,no,ctrl+shift+alt+s => workbench.action.tasks.configureTaskRunner,keybindings.json
+ShowReformatFileDialog,ctrl+shift+alt+l,ctrl+shift+alt+l,no,,"no custom binding (VS Code default, if any)"
+ShowSearchHistory,alt+down,alt+down,no,alt+down => vim.remap,keybindings.json
+ShowSettings,ctrl+alt+s,ctrl+alt+s,no,ctrl+alt+s => workbench.action.openGlobalSettings,keybindings.json
+ShowSettingsAndFindUsages,ctrl+shift+alt+7,ctrl+shift+alt+7,no,,"no custom binding (VS Code default, if any)"
+ShowTypeBookmarks,ctrl+shift+f11,ctrl+shift+f11,no,,"no custom binding (VS Code default, if any)"
+ShowUsages,ctrl+alt+7,ctrl+alt+7,no,ctrl+alt+7 => editor.action.referenceSearch.trigger,keybindings.json
+SmartStepInto,shift+f7,shift+f7,no,shift+f7 => editor.debug.action.stepIntoTargets / workbench.action.compareEditor.previousChange / merge-conflict.previous,keybindings.json
+SmartTypeCompletion,ctrl+shift+space,ctrl+shift+space,no,ctrl+shift+space => editor.action.triggerSuggest,keybindings.json
+SplitChooser,shift+alt+enter,shift+alt+enter,no,,"no custom binding (VS Code default, if any)"
+SplitChooser.Duplicate,ctrl+enter,ctrl+enter,no,ctrl+enter => lineBreakInsert / notebook.cell.insertCodeCellBelow / editor.action.goToDeclaration,keybindings.json
+SplitChooser.NextWindow,tab,tab,no,tab => acceptAlternativeSelectedSuggestion,keybindings.json
+SplitChooser.PreviousWindow,shift+tab,shift+tab,no,,"no custom binding (VS Code default, if any)"
+SplitChooser.Split,enter,enter,no,enter => acceptSelectedSuggestion / list.select / notebook.cell.edit,keybindings.json
+SplitChooser.SplitCenter,space,space,no,,"no custom binding (VS Code default, if any)"
+SplitHorizontally,,alt+h,yes,alt+h => workbench.action.splitEditorDown,keybindings.json
+SplitVertically,,alt+v,yes,alt+v => workbench.action.splitEditorRight,keybindings.json
+StepInto,f7,f7,no,f7 => workbench.action.debug.stepInto / workbench.action.compareEditor.nextChange / merge-conflict.next,keybindings.json
+StepOut,shift+f8,shift+f8,no,shift+f8 => workbench.action.debug.stepOut,keybindings.json
+StepOver,f8,f8,no,f8 => workbench.action.debug.stepOver,keybindings.json
+Stop,ctrl+f2,ctrl+f2 | alt+q,yes,ctrl+f2 => workbench.action.debug.stop; alt+q => workbench.action.debug.stop,keybindings.json
+StopBackgroundProcesses,ctrl+shift+f2,ctrl+shift+f2,no,,"no custom binding (VS Code default, if any)"
+SurroundWith,ctrl+shift+alt+b | ctrl+alt+t,ctrl+shift+alt+b | ctrl+alt+t,no,ctrl+shift+alt+b => editor.action.surroundWithSnippet; ctrl+alt+t => editor.action.surroundWithSnippet,keybindings.json
+SurroundWithLiveTemplate,ctrl+alt+j,ctrl+alt+j,no,ctrl+alt+j => editor.action.surroundWithSnippet,keybindings.json
+SwitchCoverage,ctrl+alt+6,ctrl+alt+6,no,,"no custom binding (VS Code default, if any)"
+SwitchHeaderSource,f10,f10,no,,"no custom binding (VS Code default, if any)"
+Switcher,ctrl+tab | ctrl+shift+tab,ctrl+tab | ctrl+shift+tab,no,ctrl+tab => workbench.action.quickOpenNavigateNext; ctrl+shift+tab => workbench.action.compareEditor.focusOtherSide,keybindings.json
+SwitcherIterateItems,ctrl+e,ctrl+e,no,ctrl+e => workbench.action.openPreviousEditorFromHistory,keybindings.json
+SwitcherRecentEditedChangedToggleCheckBox,ctrl+e,ctrl+e,no,ctrl+e => workbench.action.openPreviousEditorFromHistory,keybindings.json
+Synchronize,ctrl+alt+y,ctrl+alt+y,no,,"no custom binding (VS Code default, if any)"
+TextSearchAction,ctrl+shift+alt+e,ctrl+shift+alt+e,no,,"no custom binding (VS Code default, if any)"
+TodoViewGroupByFlattenPackage,ctrl+alt+c,ctrl+alt+c,no,ctrl+alt+c => editor.action.codeAction,keybindings.json
+TodoViewGroupByShowModules,ctrl+alt+m,ctrl+alt+m,no,ctrl+alt+m => editor.action.codeAction,keybindings.json
+TodoViewGroupByShowPackages,ctrl+alt+p,ctrl+alt+p,no,ctrl+alt+p => editor.action.codeAction,keybindings.json
+ToggleBookmark,f11,f11,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark0,ctrl+shift+0,ctrl+shift+0,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark1,ctrl+shift+1,ctrl+shift+1,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark2,ctrl+shift+2,ctrl+shift+2,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark3,ctrl+shift+3,ctrl+shift+3,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark4,ctrl+shift+4,ctrl+shift+4,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark5,ctrl+shift+5,ctrl+shift+5,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark6,ctrl+shift+6,ctrl+shift+6,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark7,ctrl+shift+7,ctrl+shift+7,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark8,ctrl+shift+8,ctrl+shift+8,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmark9,ctrl+shift+9,ctrl+shift+9,no,,"no custom binding (VS Code default, if any)"
+ToggleBookmarkWithMnemonic,ctrl+f11,ctrl+f11,no,,"no custom binding (VS Code default, if any)"
+ToggleFindInSelection,ctrl+alt+e,ctrl+alt+e,no,,"no custom binding (VS Code default, if any)"
+ToggleLineBreakpoint,ctrl+f8,ctrl+f8 | alt+b,yes,ctrl+f8 => editor.debug.action.toggleBreakpoint; alt+b => editor.debug.action.toggleBreakpoint,keybindings.json
+ToggleRenderedDocPresentation,ctrl+alt+q,ctrl+alt+q,no,,"no custom binding (VS Code default, if any)"
+ToggleTemporaryLineBreakpoint,ctrl+shift+alt+f8,ctrl+shift+alt+f8,no,,"no custom binding (VS Code default, if any)"
+TypeHierarchy,ctrl+h,ctrl+h,no,ctrl+h => editor.showTypeHierarchy / workbench.action.focusLeftGroup / java.action.showTypeHierarchy,keybindings.json
+UnselectPreviousOccurrence,shift+alt+j,shift+alt+j,no,shift+alt+j => cursorUndo,keybindings.json
+UnsplitAll,,shift+alt+n,yes,shift+alt+n => workbench.action.joinAllGroups,keybindings.json
+Unwrap,ctrl+shift+delete,ctrl+shift+delete,no,,"no custom binding (VS Code default, if any)"
+UsageFiltering.Imports,ctrl+i,ctrl+i,no,ctrl+i => extension.vim_ctrl+i / editor.action.codeAction,keybindings.json
+UsageFiltering.ReadAccess,ctrl+r,ctrl+r,no,ctrl+r => extension.vim_ctrl+r / editor.action.startFindReplaceAction,keybindings.json
+UsageFiltering.WriteAccess,ctrl+w,ctrl+w,no,ctrl+w => editor.action.smartSelect.grow,keybindings.json
+UsageGrouping.DirectoryStructure,ctrl+alt+d,ctrl+alt+d,no,,"no custom binding (VS Code default, if any)"
+UsageGrouping.FileStructure,ctrl+alt+f,ctrl+alt+f,no,ctrl+alt+f => editor.action.codeAction,keybindings.json
+UsageGrouping.FlattenModules,ctrl+alt+o,ctrl+alt+o,no,ctrl+alt+o => editor.action.organizeImports,keybindings.json
+UsageGrouping.Module,ctrl+alt+m,ctrl+alt+m,no,ctrl+alt+m => editor.action.codeAction,keybindings.json
+UsageGrouping.UsageType,ctrl+alt+t,ctrl+alt+t,no,ctrl+alt+t => editor.action.surroundWithSnippet,keybindings.json
+UsageView.Include,insert,insert,no,,"no custom binding (VS Code default, if any)"
+Vcs.MoveChangedLinesToChangelist,shift+alt+m,shift+alt+m,no,,"no custom binding (VS Code default, if any)"
+Vcs.Push,ctrl+shift+k,ctrl+shift+k,no,ctrl+shift+k => git.pushTo,keybindings.json
+Vcs.QuickListPopupAction,alt+`,alt+`,no,alt+` => workbench.action.quickOpen,keybindings.json
+Vcs.RollbackChangedLines,ctrl+alt+z,ctrl+alt+z,no,ctrl+alt+z => git.revertSelectedRanges,keybindings.json
+Vcs.ShowMessageHistory,ctrl+m,ctrl+m,no,,"no custom binding (VS Code default, if any)"
+Vcs.ToggleAmendCommitMode,alt+m,alt+m,no,,"no custom binding (VS Code default, if any)"
+Vcs.UpdateProject,ctrl+t,ctrl+t,no,ctrl+t => git.pull / git.sync,keybindings.json
+VcsHistory.ShowAllAffected,shift+alt+a,shift+alt+a,no,,"no custom binding (VS Code default, if any)"
+VcsShowNextChangeMarker,ctrl+shift+alt+down,ctrl+shift+alt+down,no,ctrl+shift+alt+down => workbench.action.editor.nextChange,keybindings.json
+VcsShowPrevChangeMarker,ctrl+shift+alt+up,ctrl+shift+alt+up,no,ctrl+shift+alt+up => workbench.action.editor.previousChange,keybindings.json
+ViewBreakpoints,ctrl+shift+f8,ctrl+shift+f8,no,ctrl+shift+f8 => workbench.debug.action.focusBreakpointsView,keybindings.json
+ViewSource,ctrl+enter,ctrl+enter,no,ctrl+enter => lineBreakInsert / notebook.cell.insertCodeCellBelow / editor.action.goToDeclaration,keybindings.json
+XDebugger.AttachToProcess,ctrl+alt+5,ctrl+alt+5,no,,"no custom binding (VS Code default, if any)"
+XDebugger.JumpToTypeSource,shift+f4,shift+f4,no,shift+f4 => workbench.action.copyEditorToNewWindow,keybindings.json
+XDebugger.NewWatch,insert,insert,no,,"no custom binding (VS Code default, if any)"
+XDebugger.SetValue,f2,f2,no,f2 => editor.action.marker.next,keybindings.json
+ZoomInIdeAction,ctrl+shift+alt+=,ctrl+shift+alt+=,no,,"no custom binding (VS Code default, if any)"
+ZoomOutIdeAction,ctrl+shift+alt+-,ctrl+shift+alt+-,no,,"no custom binding (VS Code default, if any)"

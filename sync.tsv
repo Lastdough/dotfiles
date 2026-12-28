@@ -3,7 +3,7 @@
 # Columns are TAB-separated:  profiles  repo path  live path
 #   profiles   comma list of machines the line applies to: fedora, pve, 204, termux, windows
 #   repo path  relative to the repo root; a trailing / means "every file in this folder"
-#   live path  ~ = home; {DOCUMENTS} and {LOCALAPPDATA} are expanded on Windows
+#   live path  ~ = home; {DOCUMENTS}, {LOCALAPPDATA} and {APPDATA} are expanded on Windows
 #
 # Add a line here when you add a file to the repo, then run the check.
 
@@ -15,6 +15,9 @@ fedora	shared/jetbrains/Alt-keys.android-studio.xml	~/.config/Google/AndroidStud
 fedora	shared/jetbrains/keymap.xml	~/.config/Google/AndroidStudio2026.2.3/options/linux/keymap.xml
 fedora	shared/jetbrains/Alt-keys.intellij.xml	~/.config/JetBrains/IntelliJIdea2026.2/keymaps/Alt-keys.xml
 fedora	shared/jetbrains/keymap.xml	~/.config/JetBrains/IntelliJIdea2026.2/options/linux/keymap.xml
+# VS Code: IdeaVim port (settings.json) and JetBrains Alt-keys (keybindings.json).
+windows	shared/vscode/settings.json	{APPDATA}/Code/User/settings.json
+windows	shared/vscode/keybindings.json	{APPDATA}/Code/User/keybindings.json
 
 # --- bash, one .bashrc per machine ---
 fedora	linux/bash/fedora/.bashrc	~/.bashrc

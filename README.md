@@ -6,17 +6,19 @@ My terminal and desktop configs for Windows and Linux.
 | --- | --- |
 | [`windows/`](windows/) | PowerShell 7 / 5.1 profile with a theme switcher, Windows Terminal settings. See [`windows/README.md`](windows/README.md). |
 | [`linux/`](linux/) | Linux configs: bash, and the [Hyprland](linux/hyprland/) desktop on Fedora. Work in progress. |
-| [`shared/`](shared/) | Configs used on both: [Starship](https://starship.rs) prompt. |
+| [`shared/`](shared/) | Configs used on both: [Starship](https://starship.rs) prompt, JetBrains keymap and IdeaVim, VS Code. |
 
 ## Layout
 
-```
+```bash
 dotfiles/
 ├── SYNC.md                           sync status per machine
 ├── sync.tsv                          repo ↔ live file mapping
 ├── sync-check.sh / sync-check.ps1    check script (bash / PowerShell)
 ├── shared/
-│   └── starship/starship.toml        → ~/.config/starship.toml
+│   ├── starship/starship.toml        → ~/.config/starship.toml
+│   ├── jetbrains/shortcuts-full.csv  every Linux IntelliJ shortcut: original, changed, VS Code
+│   └── vscode/                       → %APPDATA%/Code/User/ (settings, keybindings)
 ├── windows/
 │   ├── powershell/                   → ~/.config/powershell/ + $PROFILE stub
 │   └── windows-terminal/settings.json

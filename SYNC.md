@@ -82,3 +82,19 @@ Checked 2026-12-16 21:06 on `abdur-fedora`: 26 in sync, 0 out of sync.
 | ✅ in sync | `linux/hyprland/fcitx5/config` | `~/.config/fcitx5/config` |
 | ✅ in sync | `linux/hyprland/alacritty/alacritty.toml` | `~/.config/alacritty/alacritty.toml` |
 <!-- sync:fedora:end -->
+
+<!-- sync:windows:start -->
+### windows
+
+Checked 2026-12-28 15:47 on `Abdur-Laptop`: 5 in sync, 2 out of sync.
+
+| Status | Repo | Live |
+| --- | --- | --- |
+| ⚠️ differs (repo is newer) | `shared/starship/starship.toml` | `~/.config/starship.toml` |
+| ✅ in sync | `shared/vscode/settings.json` | `~/AppData/Roaming/Code/User/settings.json` |
+| ✅ in sync | `shared/vscode/keybindings.json` | `~/AppData/Roaming/Code/User/keybindings.json` |
+| ✅ in sync | `windows/powershell/profile.ps1` | `~/.config/powershell/profile.ps1` |
+| ✅ in sync | `windows/powershell/Microsoft.PowerShell_profile.ps1` | `~/OneDrive/Dokumen/PowerShell/Microsoft.PowerShell_profile.ps1` |
+| ✅ in sync | `windows/powershell/Microsoft.PowerShell_profile.ps1` | `~/OneDrive/Dokumen/WindowsPowerShell/Microsoft.PowerShell_profile.ps1` |
+| ⚠️ differs (live is newer) | `windows/windows-terminal/settings.json` | `~/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json` |
+<!-- sync:windows:end -->

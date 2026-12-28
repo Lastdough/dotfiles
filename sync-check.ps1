@@ -56,8 +56,9 @@ function Expand-LivePath([string] $p) {
     $docs = [Environment]::GetFolderPath('MyDocuments')   # follows OneDrive redirection
     if (-not $docs) { $docs = Join-Path $HomeDir 'Documents' }
     $localApp = if ($env:LOCALAPPDATA) { $env:LOCALAPPDATA } else { Join-Path $HomeDir 'AppData/Local' }
+    $roaming = if ($env:APPDATA) { $env:APPDATA } else { Join-Path $HomeDir '.config' }
     if ($p -match '^~') { $p = $HomeDir + $p.Substring(1) }
-    $p = $p.Replace('{DOCUMENTS}', $docs).Replace('{LOCALAPPDATA}', $localApp)
+    $p = $p.Replace('{DOCUMENTS}', $docs).Replace('{LOCALAPPDATA}', $localApp).Replace('{APPDATA}', $roaming)
     if ($OnWindows) { $p = $p.Replace('/', '\') }
     return $p
 }

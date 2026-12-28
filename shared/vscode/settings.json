@@ -1,0 +1,137 @@
+{
+    "window.enableMenuBarMnemonics": false,
+    "terminal.integrated.env.windows": {},
+    "lightrun.certificatePinningList": [
+        "515a630cfd1fb908e30087bcc20b7413ad146b9bf2b23d3aaa72c28e45b24fb2",
+        "ee80811b38e7e6c2dc4cc372cbea86bd86b446b012e427f2e19bf094afba5d12"
+    ],
+    "lightrun.serverURL": "https://app.lightrun.com",
+    "lightrun.sendSourceFullPath": true,
+    "workbench.iconTheme": "material-icon-theme",
+    "console-ninja.featureSet": "Community",
+    "files.autoSave": "afterDelay",
+    "redhat.telemetry.enabled": true,
+    "editor.fontFamily": "Consolas, 'SpaceMono Nerd Font', 'Courier New'",
+    "runme.terminal.fontFamily": "",
+    "terminal.integrated.shellIntegration.decorationsEnabled": "never",
+    "terminal.integrated.fontFamily": "SpaceMono Nerd Font",
+    "editor.formatOnPaste": true,
+    "diffEditor.ignoreTrimWhitespace": true,
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "C_Cpp.default.compilerPath": "/usr/bin/gdb",
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "editor.unicodeHighlight.invisibleCharacters": false,
+    "lightrun.deploymentName": "default",
+    "terminal.integrated.commandsToSkipShell": [
+        "language-julia.interrupt"
+    ],
+    "julia.symbolCacheDownload": true,
+    "explorer.confirmPasteNative": false,
+    "explorer.fileNesting.patterns": {
+        "*.ts": "${capture}.js",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "tsconfig.json": "tsconfig.*.json",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb",
+        "pubspec.yaml": "pubspec.lock,pubspec_overrides.yaml,.packages,.flutter-plugins,.flutter-plugins-dependencies,.metadata",
+        "*.dart": "${capture}.g.dart",
+        "*.sqlite": "${capture}.${extname}-*",
+        "*.db": "${capture}.${extname}-*",
+        "*.sqlite3": "${capture}.${extname}-*",
+        "*.db3": "${capture}.${extname}-*",
+        "*.sdb": "${capture}.${extname}-*",
+        "*.s3db": "${capture}.${extname}-*"
+    },
+    "lightrun.certificatePinning": false,
+    "lightrun.general.certificatePinning": false,
+    "lightrun.general.certificatePinningList": [
+        "515a630cfd1fb908e30087bcc20b7413ad146b9bf2b23d3aaa72c28e45b24fb2",
+        "ee80811b38e7e6c2dc4cc372cbea86bd86b446b012e427f2e19bf094afba5d12"
+    ],
+    "lightrun.general.serverURL": "https://app.lightrun.com",
+    "lightrun.general.sendSourceFullPath": true,
+    "lightrun.general.deploymentName": "default",
+    "lightrun.aiDebugger.responseTimeout": 120,
+    "lightrun.aiDebugger.maxCodeIndexSize": 512,
+    "lightrun.aiDebugger.codeIncludePaths": "",
+    "lightrun.aiDebugger.codeExcludePaths": "*test*,*Test*,*TEST*,node_modules,bin,obj,TestResults,*.spec.[jt]s,*.cy.[jt]s",
+    "julia.enableTelemetry": false,
+    "julia.enableCrashReporter": false,
+    "[python]": {
+        "diffEditor.ignoreTrimWhitespace": false
+    },
+    "diffEditor.renderSideBySide": true,
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "claudeCode.preferredLocation": "panel",
+    "chat.disableAIFeatures": true,
+    "markdown-preview-enhanced.previewTheme": "vscode.css",
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "yaml.disableSchemaDetection": [
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml"
+    ],
+    "editor.unicodeHighlight.includeComments": false,
+
+    // Python: types and parameter names in the code, type errors while typing (Pylance)
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.inlayHints.variableTypes": true,
+    "python.analysis.inlayHints.functionReturnTypes": true,
+    "python.analysis.inlayHints.callArgumentNames": "partial",
+
+    // Kotlin: only colors (also in Markdown code blocks), no language server. Real Kotlin work is in IntelliJ
+    "kotlin.languageServer.enabled": false,
+    "kotlin.debugAdapter.enabled": false,
+
+    // Vim layer: port of dotfiles/shared/ideavim/.ideavimrc (typing = IDE, moving = Vim)
+    "editor.cursorSurroundingLines": 5,
+    "vim.useSystemClipboard": true,
+    "vim.incsearch": true,
+    "vim.ignorecase": true,
+    "vim.smartcase": true,
+    "vim.timeout": 1000,
+    "vim.surround": true,
+    "vim.highlightedyank.enable": true,
+    "vim.handleKeys": {"<C-d>":true,"<C-z>":false,"<C-a>":false,"<C-b>":false,"<C-c>":false,"<C-e>":false,"<C-f>":false,"<C-g>":false,"<C-h>":false,"<C-j>":false,"<C-k>":false,"<C-l>":false,"<C-n>":false,"<C-p>":false,"<C-q>":false,"<C-s>":false,"<C-t>":false,"<C-w>":false,"<C-x>":false,"<C-y>":false,"<C-]>":false},
+    "vim.insertModeKeyBindings": [
+        {"before":["j","j"],"after":["<Esc>"]}
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {"before":["g","d"],"commands":["editor.action.revealDefinition"]},
+        {"before":["g","i"],"commands":["editor.action.goToImplementation"]},
+        {"before":["g","r"],"commands":["editor.action.referenceSearch.trigger"]},
+        {"before":["g","R"],"commands":["references-view.findReferences"]},
+        {"before":["g","t"],"commands":["testing.goToRelatedTest"]},
+        {"before":["g","s"],"commands":["java.action.navigateToSuperImplementation"]},
+        {"before":["]","e"],"commands":["editor.action.marker.next"]},
+        {"before":["[","e"],"commands":["editor.action.marker.prev"]},
+        {"before":["]","c"],"commands":["workbench.action.editor.nextChange"]},
+        {"before":["[","c"],"commands":["workbench.action.editor.previousChange"]},
+        {"before":["K"],"commands":["editor.action.showHover"]}
+    ],
+    "vim.visualModeKeyBindingsNonRecursive": [
+        {"before":["("],"after":["S",")"]},
+        {"before":[")"],"after":["S",")"]},
+        {"before":["{"],"after":["S","}"]},
+        {"before":["}"],"after":["S","}"]},
+        {"before":["["],"after":["S","]"]},
+        {"before":["]"],"after":["S","]"]},
+        {"before":["\""],"after":["S","\""]},
+        {"before":["'"],"after":["S","'"]},
+        {"before":["`"],"after":["S","`"]},
+        {"before":["<BS>"],"after":["\"","_","c"]},
+        {"before":["p"],"after":["P"]}
+    ]
+}

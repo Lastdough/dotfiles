@@ -61,15 +61,18 @@ esac
 if [ -t 1 ]; then G=$'\e[32m'; Y=$'\e[33m'; R=$'\e[31m'; D=$'\e[2m'; N=$'\e[0m'; else G= Y= R= D= N=; fi
 
 expand_path() {
-    local p="$1" docs localapp
+    local p="$1" docs localapp roaming
     docs="${USERPROFILE:-$HOME}/Documents"
     localapp="${LOCALAPPDATA:-$HOME/AppData/Local}"
+    roaming="${APPDATA:-$HOME/.config}"
     if command -v cygpath >/dev/null 2>&1; then
         docs="$(cygpath -u "$docs")"; localapp="$(cygpath -u "$localapp")"
+        roaming="$(cygpath -u "$roaming")"
     fi
     p="${p/#\~/$HOME}"
     p="${p//\{DOCUMENTS\}/$docs}"
     p="${p//\{LOCALAPPDATA\}/$localapp}"
+    p="${p//\{APPDATA\}/$roaming}"
     printf '%s' "$p"
 }
 
