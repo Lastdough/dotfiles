@@ -18,6 +18,8 @@ fedora	shared/jetbrains/keymap.xml	~/.config/JetBrains/IntelliJIdea2026.2/option
 # VS Code: IdeaVim port (settings.json) and JetBrains Alt-keys (keybindings.json).
 windows	shared/vscode/settings.json	{APPDATA}/Code/User/settings.json
 windows	shared/vscode/keybindings.json	{APPDATA}/Code/User/keybindings.json
+fedora	shared/vscode/settings.json	~/.config/Code/User/settings.json
+fedora	shared/vscode/keybindings.json	~/.config/Code/User/keybindings.json
 
 # --- bash, one .bashrc per machine ---
 fedora	linux/bash/fedora/.bashrc	~/.bashrc

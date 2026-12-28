@@ -69,8 +69,8 @@
     "[html]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
-    "claudeCode.preferredLocation": "panel",
     "chat.disableAIFeatures": true,
+    "claudeCode.preferredLocation": "panel",
     "markdown-preview-enhanced.previewTheme": "vscode.css",
     "[typescriptreact]": {
         "editor.defaultFormatter": "vscode.typescript-language-features"
@@ -133,5 +133,15 @@
         {"before":["`"],"after":["S","`"]},
         {"before":["<BS>"],"after":["\"","_","c"]},
         {"before":["p"],"after":["P"]}
-    ]
+    ],
+    "workbench.editorAssociations": {
+        "{hexdiff}:/**/*": "hexEditor.hexedit",
+        "*.md": "vscode.markdown.editor"
+    },
+    "workbench.diffEditorAssociations": {
+        "{hexdiff}:/**/*": "hexEditor.hexedit",
+        "*.md": "vscode.markdown.editor"
+    },
+    "diffEditor.useInlineViewWhenSpaceIsLimited": true,
+    "diffEditor.experimental.showMoves": true
 }
