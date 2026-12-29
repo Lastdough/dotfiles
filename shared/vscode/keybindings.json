@@ -277,6 +277,12 @@
     {"key":"shift+alt+up","command":"editor.action.moveLinesUpAction","when":"editorTextFocus && !editorReadonly"},
     {"key":"shift+alt+down","command":"editor.action.moveLinesDownAction","when":"editorTextFocus && !editorReadonly"},
 
+    // Ctrl+K = commit, like JetBrains (normal mode: split above, see the Vim layer). Turns off VS Code's Ctrl+K chords.
+    {"key":"ctrl+k","command":"workbench.view.scm","when":"!terminalFocus"},
+    {"key":"shift+alt+r","command":"testing.reRunLastRun","when":"!terminalFocus"},
+    {"key":"shift+alt+left","command":"workbench.action.previousEditor","when":"!terminalFocus"},
+    {"key":"shift+alt+right","command":"workbench.action.nextEditor","when":"!terminalFocus"},
+
     // JetBrains Alt-keys (from dotfiles/shared/jetbrains/Alt-keys.intellij.xml)
     {"key":"alt+f","command":"workbench.action.quickOpen","when":"!terminalFocus"},
     {"key":"alt+c","command":"workbench.action.showAllSymbols","when":"!terminalFocus"},
@@ -314,9 +320,9 @@
     {"key":"shift+alt+k","command":"claude-vscode.insertAtMention","when":"editorTextFocus"},
     {"key":"alt+o","command":"workbench.action.gotoSymbol","when":"!terminalFocus"},
 
-    // Vim layer (from .ideavimrc sethandler): Ctrl+D/U/O/I/R/V are Vim outside insert mode, Ctrl+H/J/K/L move between splits in normal mode
+    // Vim layer (from .ideavimrc sethandler): Ctrl+U/O/I/R/V are Vim outside insert mode, Ctrl+D only in normal mode (visual: duplicate selection), Ctrl+H/J/K/L move between splits in normal mode
     {"key":"ctrl+d","command":"-extension.vim_ctrl+d"},
-    {"key":"ctrl+d","command":"extension.vim_ctrl+d","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
+    {"key":"ctrl+d","command":"extension.vim_ctrl+d","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode == 'Normal'"},
     {"key":"ctrl+u","command":"-extension.vim_ctrl+u"},
     {"key":"ctrl+u","command":"extension.vim_ctrl+u","when":"editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"},
     {"key":"ctrl+o","command":"-extension.vim_ctrl+o"},

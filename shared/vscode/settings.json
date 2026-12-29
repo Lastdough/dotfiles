@@ -90,6 +90,8 @@
     "python.analysis.inlayHints.variableTypes": true,
     "python.analysis.inlayHints.functionReturnTypes": true,
     "python.analysis.inlayHints.callArgumentNames": "partial",
+    // Python Environments extension looped on venv lookups and froze the extension host (2026-12-29)
+    "python.useEnvironmentsExtension": false,
 
     // Kotlin: only colors (also in Markdown code blocks), no language server. Real Kotlin work is in IntelliJ
     "kotlin.languageServer.enabled": false,
@@ -143,5 +145,8 @@
         "*.md": "vscode.markdown.editor"
     },
     "diffEditor.useInlineViewWhenSpaceIsLimited": true,
-    "diffEditor.experimental.showMoves": true
+    "diffEditor.experimental.showMoves": true,
+    "cSpell.language": "en",
+    "cSpell.diagnosticLevel": "Information",
+    "cSpell.userWords": []
 }
