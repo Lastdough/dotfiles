@@ -9,3 +9,7 @@
 
 [Hotkey/EnumerateGroupBackwardKeys]
 0=
+
+# One on/off state for all windows, so Super+Space always means the same
+[Behavior]
+ShareInputState=All

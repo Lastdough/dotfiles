@@ -48,7 +48,7 @@ SCRATCHPAD
   Mod + minus              show / hide scratchpad
 
 EXTRAS (not in i3)
-  Mod + Space              switch English <-> Japanese (fcitx5 + Anthy)
+  Mod + Space              Japanese input on / off (fcitx5 + Anthy)
                            (in i3 this is "focus tiling/floating")
   Mod + Esc                lock screen
   Mod + e                  file manager (Nautilus)

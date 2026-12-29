@@ -114,7 +114,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("hypridle")
     hl.exec_cmd("/usr/libexec/hyprpolkitagent")
     hl.exec_cmd("nm-applet --indicator")
-    hl.exec_cmd("fcitx5 -d --replace")
+    -- fcitx5 is not started here: Super+Space starts it when needed (scripts/toggle-input.sh)
     hl.exec_cmd(hyprDir .. "/scripts/clipboard.sh watch")   -- clipboard history (cliphist)
 
     -- My apps (start minimized to the tray, same as in GNOME)

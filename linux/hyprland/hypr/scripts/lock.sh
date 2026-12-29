@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
-# Switch the input method back to English before showing the lock screen
-fcitx5-remote -c 2>/dev/null
-pidof hyprlock || hyprlock
+# Turn Japanese input off before showing the lock screen.
+# (Only if it's running: fcitx5-remote would start it otherwise.)
+pidof hyprlock >/dev/null && exit 0
+pidof fcitx5 >/dev/null && timeout 1 fcitx5-remote -e 2>/dev/null
+hyprlock
